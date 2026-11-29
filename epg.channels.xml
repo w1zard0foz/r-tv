@@ -298,8 +298,6 @@
 <channel site="gatotv.com" site_id="discovery_theater_latinoamerica" lang="es" xmltv_id="DiscoveryTheaterLatinAmerica.us">Canal Discovery Theater (Latinoamérica)</channel>
 <channel site="gatotv.com" site_id="esne_tv" lang="es" xmltv_id="ESNETV.us">Canal ESNE TV</channel>
 <channel site="gatotv.com" site_id="espn_2_colombia" lang="es" xmltv_id="ESPN2LatinAmerica.us">Canal ESPN 2 (Colombia)</channel>
-<channel site="gatotv.com" site_id="espn_3_sur" lang="es" xmltv_id="ESPN3LatinAmerica.us">Canal ESPN 3 (Sur)</channel>
-<channel site="gatotv.com" site_id="espn_4_norte" lang="es" xmltv_id="ESPN4LatinAmerica.us">Canal ESPN 4 (Norte)</channel>
 <channel site="gatotv.com" site_id="espn_deportes" lang="es" xmltv_id="ESPNDeportes.us">Canal ESPN Deportes</channel>
 <channel site="gatotv.com" site_id="espn_chile" lang="es" xmltv_id="ESPNLatinAmerica.us">Canal ESPN (Chile)</channel>
 <channel site="gatotv.com" site_id="estrella_tv" lang="es" xmltv_id="EstrellaTV.us">Canal Estrella TV</channel>
@@ -408,6 +406,7 @@
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6827b9579beea89c38b6df55" lang="en" xmltv_id="50CentAction.us">50 Cent Action</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-5f8ee3727c75fa002d9e47c1" lang="en" xmltv_id="ACCDigitalNetwork.us">ACCDN</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6151d74593dbf246f0843f01" lang="en" xmltv_id="AccuWeatherNOW.us">AccuWeather NOW</channel>
+<channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-63504925a97bd70eaef54f01" lang="en" xmltv_id="ACLCornholeTV.us">ACL Cornhole TV</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-6533e9b1df3ccc650a965646" lang="en" xmltv_id="AdventureEarth.de">Adventure Earth</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-60e737a4ebef9d002c4d0a0c" lang="en" xmltv_id="AfroLandTV.us">AfroLandTV</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-628bb0eafcb403aa62d2317d" lang="en" xmltv_id="ALLBLKGems.us">ALLBLK Gems</channel>
