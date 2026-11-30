@@ -634,7 +634,6 @@
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-621672612c2627c068e73ad6" lang="en" xmltv_id="WatchitKID.us">Watch it Kid</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-5fd115b8b7ef8d002dcf1817" lang="en" xmltv_id="WaypointTV.us">Waypoint TV</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-5f0ff266d71dcb00449ec030" lang="en" xmltv_id="WeatherSpy.us">WeatherSpy</channel>
-<channel site="i.mjh.nz" site_id="Plex/gb#64305451fc3be5947773c339-6578ec93eef129f30fb38dfd" lang="en" xmltv_id="WedoBigStories.ch">wedo big stories</channel>
 <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-66915d35086cb6d46eae12c8" lang="en" xmltv_id="WeedsNurseJackie.us">Weeds &amp;amp; Nurse Jackie</channel>
 <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-66fbf9cf128ab3f65b259bcb" lang="en" xmltv_id="WillowSports.us">Willow Sports</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-6515fb621fc969615e69d16e" lang="en" xmltv_id="WipeoutXtra.us">WipeoutXtra</channel>
@@ -1153,6 +1152,7 @@
 <channel site="sky.com" site_id="DE#504" lang="de" xmltv_id="DeluxeRap.de">Deluxe Rap</channel>
 <channel site="sky.com" site_id="DE#2029" lang="de" xmltv_id="Dokusat.de">Dokusat</channel>
 <channel site="sky.com" site_id="DE#102" lang="de" xmltv_id="Handystar.de">Handystar TV HD</channel>
+<channel site="sky.com" site_id="DE#9138" lang="de" xmltv_id="HGTV.de">HGTV HD</channel>
 <channel site="sky.com" site_id="DE#3227" lang="de" xmltv_id="HopeChannelGerman.de">Hope TV</channel>
 <channel site="sky.com" site_id="DE#1104" lang="de" xmltv_id="HSE.de">HSE HD</channel>
 <channel site="sky.com" site_id="DE#5501" lang="de" xmltv_id="HSEExtra.de">HSE Extra HD</channel>
