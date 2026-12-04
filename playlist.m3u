@@ -2294,8 +2294,6 @@ https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="🇫🇷 France",Euronews Russian (720p)
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="🇫🇷 France",Euronews Russian (576p)
-http://s7.merlive.am/EURONEWS/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="🇫🇷 France",Euronews Russian (576p)
 http://tmptv.sunduk.tv/CH31/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="🇫🇷 France",Euronews Spanish (1080p)
 https://iptv.bitred.cl/euronews/index.m3u8
@@ -2497,8 +2495,6 @@ http://185.228.163.146:8000/play/a00g/index.m3u8
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Melody.fr" group-title="🇫🇷 France",Melody (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Mezzo.fr" group-title="🇫🇷 France",Mezzo (576p)
-http://s7.merlive.am/Mezzo/index.m3u8
 #EXTINF:-1 tvg-id="MezzoLive.fr" group-title="🇫🇷 France",Mezzo Live (1080p)
 http://stream.mcquack.net/276/index.m3u8
 #EXTINF:-1 tvg-id="MezzoLive.fr" group-title="🇫🇷 France",Mezzo Live
@@ -4329,8 +4325,6 @@ http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
 http://92.114.85.87:8007/play/a009
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" group-title="🇬🇧 United Kingdom",Cartoon Network CEE Romania (576i)
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" group-title="🇬🇧 United Kingdom",Cartoon Network CEE Russia (576p)
-http://s7.merlive.am/CartoonNetwork/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" group-title="🇬🇧 United Kingdom",Cartoon Network CEE Ukraine (576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk" group-title="🇬🇧 United Kingdom",Cartoon Network Western Europe Portugal (1080p)
@@ -4635,6 +4629,8 @@ https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/720
 https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" group-title="🇬🇧 United Kingdom",Disney Channel EMEA (576p)
 http://5.57.74.130/Disney/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk" group-title="🇬🇧 United Kingdom",BabyTV Latin America (1080p)
+https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCArabic.uk" group-title="🇬🇧 United Kingdom",BBC Arabic (720p)
@@ -7749,6 +7745,48 @@ https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c7
 https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive2.us" group-title="🇺🇸 United States",ABC News Live 2 (1080p)
 https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" group-title="🇺🇸 United States",Star Channel Latin America (1080p)
+https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us" group-title="🇺🇸 United States",Nickelodeon Latin America (1080p)
+https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us" group-title="🇺🇸 United States",Nick Jr. Latin America (1080p)
+https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" group-title="🇺🇸 United States",Universal TV Latin America (1080p)
+https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" group-title="🇺🇸 United States",Studio Universal Latin America (1080p)
+https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
+#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us" group-title="🇺🇸 United States",USA Network Latin America (1080p)
+https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
+#EXTINF:-1 tvg-id="TelemundoInternacional.us" group-title="🇺🇸 United States",Telemundo Internacional (1080p)
+https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us" group-title="🇺🇸 United States",E! Latin America (1080p)
+https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" group-title="🇺🇸 United States",Discovery Channel Latin America (1080p)
+https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" group-title="🇺🇸 United States",Discovery Kids Latin America (1080p)
+https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" group-title="🇺🇸 United States",Animal Planet Latin America HD (1080p)
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" group-title="🇺🇸 United States",TLC Latin America (1080p)
+https://cdnbarinas.tvzamora.com/tlc/index.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us" group-title="🇺🇸 United States",HGTV Latin America (1080p)
+https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" group-title="🇺🇸 United States",Food Network Latin America (1080p)
+https://cdnbarinas.tvzamora.com/food_network/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" group-title="🇺🇸 United States",Discovery Science Latin America (1080p)
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" group-title="🇺🇸 United States",Discovery Turbo Latin America (1080p)
+https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" group-title="🇺🇸 United States",TNT Latin America Pacific (1080p)
+https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" group-title="🇺🇸 United States",TNT Series Latin America (1080p)
+https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us" group-title="🇺🇸 United States",Warner Channel (1080p)
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us" group-title="🇺🇸 United States",TCM Latin America (1080p)
+https://cdnbarinas.tvzamora.com/tcm/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" group-title="🇺🇸 United States",Comedy Central Latin America (1080p)
+https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)
@@ -12175,8 +12213,6 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
 https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="📰 International News",Euronews Russian (720p)
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="📰 International News",Euronews Russian (576p)
-http://s7.merlive.am/EURONEWS/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" group-title="📰 International News",Euronews Russian (576p)
 http://tmptv.sunduk.tv/CH31/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="📰 International News",Euronews Spanish (1080p)
