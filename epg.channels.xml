@@ -30,7 +30,6 @@
 <channel site="canalplus.com" site_id="#633" lang="fr" xmltv_id="BFMTV.fr">BFM TV</channel>
 <channel site="canalplus.com" site_id="#525" lang="fr" xmltv_id="CanalJ.fr">CANAL J</channel>
 <channel site="canalplus.com" site_id="#301" lang="fr" xmltv_id="CanalPlus.fr">CANAL+</channel>
-<channel site="canalplus.com" site_id="#177" lang="fr" xmltv_id="CanalPlusSport.fr">CANAL+SPORT</channel>
 <channel site="canalplus.com" site_id="#681" lang="fr" xmltv_id="ChassePeche.fr">CHASSE ET PECHE</channel>
 <channel site="canalplus.com" site_id="#531" lang="fr" xmltv_id="CinePlusClassic.fr">CINE+ CLASSIC</channel>
 <channel site="canalplus.com" site_id="#64" lang="fr" xmltv_id="CNBCEurope.uk">CNBC</channel>
@@ -1023,7 +1022,6 @@
 <channel site="melita.com" site_id="80429c96-4a21-43a5-8380-ce83e3c42153" lang="it" xmltv_id="ClassTVModa.it">TV Moda</channel>
 <channel site="melita.com" site_id="dac0cc07-c3f1-4753-a1b6-fd9465ba2e20" lang="en" xmltv_id="CartoonitoCEE.uk">Boomerang</channel>
 <channel site="meo.pt" site_id="CART" lang="pt" xmltv_id="CartoonNetworkWesternEurope.uk">Cartoon Network</channel>
-<channel site="meo.pt" site_id="DAZN3" lang="pt" xmltv_id="DAZN3.uk">DAZN 3</channel>
 <channel site="meo.pt" site_id="MCMTHD" lang="pt" xmltv_id="MCMTop.fr">MCM Top</channel>
 <channel site="meuguia.tv" site_id="135" lang="pt" xmltv_id="Combate.br">Combate</channel>
 <channel site="meuguia.tv" site_id="DTU" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us">Discovery Turbo</channel>
@@ -1065,7 +1063,6 @@
 <channel site="ontvtonight.com" site_id="ca#69031617/chch-hdtv" lang="en" xmltv_id="CHCHDT.ca">CHCH HDTV</channel>
 <channel site="ontvtonight.com" site_id="ca#69033920/tv5-quebec-canada-hdtv" lang="en" xmltv_id="TV5QuebecCanada.ca">TV5 Québec Canada HDTV</channel>
 <channel site="ontvtonight.com" site_id="us#69048344/abc" lang="en" xmltv_id="ABC.us">ABC</channel>
-<channel site="ontvtonight.com" site_id="us#69047124/amc-east" lang="en" xmltv_id="AMC.us">AMC (East)</channel>
 <channel site="ontvtonight.com" site_id="us#69047235/animal-planet-east" lang="en" xmltv_id="AnimalPlanet.us">Animal Planet (East)</channel>
 <channel site="ontvtonight.com" site_id="us#69030398/big-ten-network-national" lang="en" xmltv_id="BigTenNetwork.us">Big Ten Network (National)</channel>
 <channel site="ontvtonight.com" site_id="us#69043286/bounce-tv" lang="en" xmltv_id="Bounce.us">Bounce TV</channel>
@@ -1189,6 +1186,7 @@
 <channel site="startimestv.com" site_id="381" lang="fr" xmltv_id="TV5MondeAfrica.fr">TV5 MONDE</channel>
 <channel site="superguidatv.it" site_id="lazio-style-channel/sky-sport/58" lang="it" xmltv_id="LazioStyleChannel.it">Lazio Style Channel</channel>
 <channel site="tataplay.com" site_id="1823" lang="en" xmltv_id="PrimeAsiaTV.ca">Prime Asia</channel>
+<channel site="tcm.com" site_id="tcm" lang="en" xmltv_id="TCM.us">TCM</channel>
 <channel site="teleboy.ch" site_id="5" lang="de" xmltv_id="SRFinfo.ch">SRF info</channel>
 <channel site="teleboy.ch" site_id="20" lang="de" xmltv_id="TeleM1.ch">Tele M1</channel>
 <channel site="teleboy.ch" site_id="72" lang="de" xmltv_id="TeleZuri.ch">TeleZüri</channel>
@@ -1269,7 +1267,6 @@
 <channel site="tvguide.com" site_id="9200012085" lang="en" xmltv_id="CMT.us">CMT</channel>
 <channel site="tvguide.com" site_id="9200012343" lang="en" xmltv_id="E.us">E!</channel>
 <channel site="tvguide.com" site_id="9200014754" lang="en" xmltv_id="MTV.us">MTV</channel>
-<channel site="tvguide.com" site_id="9200017928" lang="en" xmltv_id="TCM.us">Turner Classic Movies</channel>
 <channel site="tvguide.com" site_id="9200018188" lang="en" xmltv_id="WeTV.us">WE tv</channel>
 <channel site="tvguide.com" site_id="9200018475" lang="en" xmltv_id="DisneyChannel.us">Disney</channel>
 <channel site="tvguide.com" site_id="9200018514" lang="en" xmltv_id="CBS.us">CBS National</channel>
