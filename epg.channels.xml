@@ -203,6 +203,7 @@
 <channel site="entertainment.ie" site_id="channel-4" lang="en" xmltv_id="Channel4.uk">Channel 4</channel>
 <channel site="entertainment.ie" site_id="great-movies" lang="en" xmltv_id="GREATmovies.uk">Great! Movies</channel>
 <channel site="entertainment.ie" site_id="great-movies-romance" lang="en" xmltv_id="GREATromance.uk">Great! Movies Romance</channel>
+<channel site="entertainment.ie" site_id="sky-sports-football" lang="en" xmltv_id="SkySportsFootball.uk">Sky Sports Football</channel>
 <channel site="epg.iptvx.one" site_id="abc-news-live-us" lang="ru" xmltv_id="ABCNewsLive.us">ABC News Live [US]</channel>
 <channel site="epg.iptvx.one" site_id="cartoon-network" lang="ru" xmltv_id="CartoonNetwork.us">Cartoon Network</channel>
 <channel site="epg.iptvx.one" site_id="cinemax" lang="ru" xmltv_id="Cinemax.us">Cinemax</channel>
@@ -386,7 +387,6 @@
 <channel site="i.mjh.nz" site_id="Flash/epg#ticker-news" lang="en" xmltv_id="tickerNews.au">Ticker News</channel>
 <channel site="i.mjh.nz" site_id="Flash/epg#usa-today" lang="en" xmltv_id="USATODAY.us">USA Today</channel>
 <channel site="i.mjh.nz" site_id="Foxtel/epg#NAT" lang="en" xmltv_id="NatureTime.ca">Nature Time</channel>
-<channel site="i.mjh.nz" site_id="Foxtel/epg#RTV" lang="en" xmltv_id="Racingcom.au">RACING.COM</channel>
 <channel site="i.mjh.nz" site_id="Foxtel/epg#SRA" lang="en" xmltv_id="SkyRacing1.au">Sky Racing 1</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6827b9579beea89c38b6df55" lang="en" xmltv_id="50CentAction.us">50 Cent Action</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-5f8ee3727c75fa002d9e47c1" lang="en" xmltv_id="ACCDigitalNetwork.us">ACCDN</channel>
