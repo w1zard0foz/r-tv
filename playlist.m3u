@@ -513,8 +513,6 @@ http://rtmp.smartstream.video:1935/capco/tv29/playlist.m3u8
 https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 #EXTINF:-1 tvg-id="TVOKids.ca" group-title="🇨🇦 Canada",TVOKids (720p)
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="TVOKids.ca" group-title="🇨🇦 Canada",TVOKids
-https://bcovlive-a.akamaihd.net/rf86f817779524249abf842af6d16f55f/us-east-1/15364602001/playlist.m3u8
 #EXTINF:-1 tvg-id="48Hours.us" group-title="🇨🇦 Canada",48 Hours
 https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1 group-title="🇨🇦 Canada",All My Children
@@ -1337,8 +1335,6 @@ https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
 http://90.183.52.46:4000/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de" group-title="🇩🇪 Germany",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-id="Nickelodeon.de" group-title="🇩🇪 Germany",Nickelodeon Deutschland [Geo-blocked]
-https://unilivemtveu-lh.akamaihd.net/i/nickde_1@448749/master.m3u8
 #EXTINF:-1 tvg-id="NiederbayernTV.de" group-title="🇩🇪 Germany",Niederbayern TV (720p)
 https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
 #EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" group-title="🇩🇪 Germany",Niederbayern TV Deggendorf & Straubing (1080p)
@@ -2679,6 +2675,8 @@ https://live.azenagroup.com/zenith/index.m3u8
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 #EXTINF:-1 tvg-id="AirConnectTV.fr" group-title="🇫🇷 France",Air Connect TV (576p)
 https://tv.airconnectradio.com/live.m3u8
+#EXTINF:-1 tvg-id="13emeRue.fr" group-title="🇫🇷 France",13eme Rue (1080p)
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="4Afghanistan.fr" group-title="🇫🇷 France",4 Afghanistan
 https://4afghls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Kurd.fr" group-title="🇫🇷 France",4 Kurd
@@ -4627,6 +4625,8 @@ http://5.57.74.130/Disney/index.m3u8
 https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 #EXTINF:-1 tvg-id="SkySportsFootball.uk" group-title="🇬🇧 United Kingdom",Sky Sports Football
 https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
+#EXTINF:-1 tvg-id="NickelodeonGlobal.uk" group-title="🇬🇧 United Kingdom",Nickelodeon Global (576p)
+http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCArabic.uk" group-title="🇬🇧 United Kingdom",BBC Arabic (720p)
@@ -7843,6 +7843,46 @@ https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="🇺🇸 United States",Cartoon Network HD East (1080p) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us" group-title="🇺🇸 United States",TCM Latin America (1080p)
+https://tinyurl.com/COLtcm
+#EXTINF:-1 tvg-id="WarnerChannel.us" group-title="🇺🇸 United States",Warner Channel Colombia (1080p)
+https://tinyurl.com/COLwarnerchannel
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" group-title="🇺🇸 United States",ESPN 6 Latin America (1080p)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" group-title="🇺🇸 United States",Comedy Central Latin America (1080p)
+http://38.250.174.39:8199/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" group-title="🇺🇸 United States",Universal TV Latin America (1080p)
+http://38.250.174.39:8199/play/a01f/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryWorld.us" group-title="🇺🇸 United States",Discovery World (1080p)
+http://38.250.174.39:8199/play/a01i/index.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.us" group-title="🇺🇸 United States",TNT Novelas (1080p)
+http://38.250.174.39:8199/play/a01k/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" group-title="🇺🇸 United States",ESPN 3 Latin America (1080p)
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" group-title="🇺🇸 United States",MTV Latin America (1080p)
+http://38.250.174.39:8199/play/a01m/index.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" group-title="🇺🇸 United States",TLC Latin America (1080p)
+http://38.250.174.39:8199/play/a02r/index.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us" group-title="🇺🇸 United States",HGTV Latin America (1080p)
+http://38.250.174.39:8199/play/a02w/index.m3u8
+#EXTINF:-1 tvg-id="EWTN.us" group-title="🇺🇸 United States",EWTN Latin America (1080p)
+http://38.250.174.39:8199/play/a02y/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" group-title="🇺🇸 United States",National Geographic Latin America (1080p)
+http://38.250.174.39:8199/play/a03a/index.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" group-title="🇺🇸 United States",TNT Latin America Pacific (1080p)
+http://38.250.174.39:8199/play/a03b/index.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us" group-title="🇺🇸 United States",Cinecanal Pacific (1080p)
+http://38.250.174.39:8199/play/a03c/index.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" group-title="🇺🇸 United States",AXN Latin America Andes (1080p)
+http://38.250.174.39:8199/play/a03e/index.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" group-title="🇺🇸 United States",Investigation Discovery Latin America (1080p)
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" group-title="🇺🇸 United States",ESPN 4 Latin America (1080p)
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="FXLatinAmerica.us" group-title="🇺🇸 United States",FX Latin America (1080p)
+http://38.250.174.39:8199/play/a03j/index.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" group-title="🇺🇸 United States",Star Channel Latin America (1080p)
+http://38.250.174.39:8199/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)

@@ -80,6 +80,7 @@
 <channel site="canalplus.com" site_id="#142" lang="fr" xmltv_id="UshuaiaTV.fr">USHUAIA TV</channel>
 <channel site="canalplus.com" site_id="#296" lang="fr" xmltv_id="W9.fr">W9</channel>
 <channel site="canalplus.com" site_id="re#160005" lang="fr" xmltv_id="AntenneReunion.fr">ANTENNE REUNION</channel>
+<channel site="chaines-tv.orange.fr" site_id="2" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_13eme_rue%2F20250415_154318%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="13emeRue.fr">13EME RUE</channel>
 <channel site="chaines-tv.orange.fr" site_id="90349" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_20_minutes_tv_idf%2F20250128_134154%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="20MinutesTV.fr">20 MINUTES TV IDF</channel>
 <channel site="chaines-tv.orange.fr" site_id="90239" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_africa24%2F20151026_092415%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="Africa24.fr">AFRICA 24</channel>
 <channel site="chaines-tv.orange.fr" site_id="90360" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_alpe_d_huez_television%2F20250515_172038%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="AlpedHuezTV.fr">ALPE D&apos;HUEZ TELEVISION</channel>
@@ -285,6 +286,8 @@
 <channel site="gatotv.com" site_id="discovery_theater_latinoamerica" lang="es" xmltv_id="DiscoveryTheaterLatinAmerica.us">Canal Discovery Theater (Latinoamérica)</channel>
 <channel site="gatotv.com" site_id="esne_tv" lang="es" xmltv_id="ESNETV.us">Canal ESNE TV</channel>
 <channel site="gatotv.com" site_id="espn_2_colombia" lang="es" xmltv_id="ESPN2LatinAmerica.us">Canal ESPN 2 (Colombia)</channel>
+<channel site="gatotv.com" site_id="espn_3_sur" lang="es" xmltv_id="ESPN3LatinAmerica.us">Canal ESPN 3 (Sur)</channel>
+<channel site="gatotv.com" site_id="espn_4_norte" lang="es" xmltv_id="ESPN4LatinAmerica.us">Canal ESPN 4 (Norte)</channel>
 <channel site="gatotv.com" site_id="espn_deportes" lang="es" xmltv_id="ESPNDeportes.us">Canal ESPN Deportes</channel>
 <channel site="gatotv.com" site_id="espn_chile" lang="es" xmltv_id="ESPNLatinAmerica.us">Canal ESPN (Chile)</channel>
 <channel site="gatotv.com" site_id="estrella_tv" lang="es" xmltv_id="EstrellaTV.us">Canal Estrella TV</channel>
