@@ -81,7 +81,6 @@
 <channel site="canalplus.com" site_id="#296" lang="fr" xmltv_id="W9.fr">W9</channel>
 <channel site="canalplus.com" site_id="re#160005" lang="fr" xmltv_id="AntenneReunion.fr">ANTENNE REUNION</channel>
 <channel site="chaines-tv.orange.fr" site_id="2" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_13eme_rue%2F20250415_154318%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="13emeRue.fr">13EME RUE</channel>
-<channel site="chaines-tv.orange.fr" site_id="90349" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_20_minutes_tv_idf%2F20250128_134154%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="20MinutesTV.fr">20 MINUTES TV IDF</channel>
 <channel site="chaines-tv.orange.fr" site_id="90239" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_africa24%2F20151026_092415%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="Africa24.fr">AFRICA 24</channel>
 <channel site="chaines-tv.orange.fr" site_id="90360" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_alpe_d_huez_television%2F20250515_172038%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="AlpedHuezTV.fr">ALPE D&apos;HUEZ TELEVISION</channel>
 <channel site="chaines-tv.orange.fr" site_id="90341" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_bfm_lyon%2F20250516_141503%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="BFMLyon.fr">BFM LYON</channel>
@@ -259,18 +258,14 @@
 <channel site="freeview.co.uk" site_id="64257#27424" lang="en" xmltv_id="PopUp.uk">POP UP</channel>
 <channel site="freeview.co.uk" site_id="64257#13120" lang="en" xmltv_id="QVC.uk">QVC</channel>
 <channel site="freeview.co.uk" site_id="64416#17792" lang="en" xmltv_id="S4C.uk">S4C HD</channel>
-<channel site="freeview.co.uk" site_id="64257#28224" lang="en" xmltv_id="TalkingPicturesTV.uk">TalkingPictures TV</channel>
 <channel site="freeview.co.uk" site_id="64257#22592" lang="en" xmltv_id="talkSPORT.uk">talkSPORT</channel>
 <channel site="freeview.co.uk" site_id="64257#16406" lang="en" xmltv_id="TalkTV.uk">Talk</channel>
 <channel site="freeview.co.uk" site_id="64257#20160" lang="en" xmltv_id="TBNUK.uk">TBN UK</channel>
 <channel site="freeview.co.uk" site_id="64257#23904" lang="en" xmltv_id="Thats70s.uk">That&apos;s 70s</channel>
-<channel site="freeview.co.uk" site_id="64409#32880" lang="en" xmltv_id="ThatsTV.uk">That&apos;s TV</channel>
 <channel site="freeview.co.uk" site_id="64257#16280" lang="en" xmltv_id="TinyPop.uk">Tiny Pop</channel>
 <channel site="freeview.co.uk" site_id="64257#15592" lang="en" xmltv_id="TJC.uk">TJC</channel>
-<channel site="freeview.co.uk" site_id="64257#27392" lang="en" xmltv_id="TogetherTV.uk">Together TV+1</channel>
 <channel site="freeview.co.uk" site_id="64257#14448" lang="en" xmltv_id="TrueCrime.uk">TRUE CRIME</channel>
 <channel site="freeview.co.uk" site_id="64377#30465" lang="en" xmltv_id="TVWarehouse.uk">TV Warehouse+1</channel>
-<channel site="freeview.co.uk" site_id="64257#12298" lang="en" xmltv_id="UW.uk">U&amp;W</channel>
 <channel site="freeview.co.uk" site_id="64257#14464" lang="en" xmltv_id="WildEarth.za">WildEarth</channel>
 <channel site="gatotv.com" site_id="amc_espana" lang="es" xmltv_id="AMCEurope.uk">Canal AMC (España)</channel>
 <channel site="gatotv.com" site_id="axn_andes" lang="es" xmltv_id="AXNLatinAmerica.us">Canal AXN (Andes)</channel>
@@ -1050,6 +1045,7 @@
 <channel site="mytelly.co.uk" site_id="1511/cnbc-uk" lang="en" xmltv_id="CNBCUK.uk">CNBC UK</channel>
 <channel site="mytelly.co.uk" site_id="1803/utsav-bharat" lang="en" xmltv_id="UtsavBharat.uk">Utsav Bharat</channel>
 <channel site="mytelly.co.uk" site_id="1915/now-80s" lang="en" xmltv_id="Now80s.uk">NOW 80s</channel>
+<channel site="mytelly.co.uk" site_id="1916/clubland-tv" lang="en" xmltv_id="ClublandTV.uk">Clubland TV</channel>
 <channel site="mytelly.co.uk" site_id="1917/now-70s" lang="en" xmltv_id="Now70s.uk">NOW 70s</channel>
 <channel site="mytelly.co.uk" site_id="2256/qvc-beauty" lang="en" xmltv_id="QVCBeauty.uk">QVC Beauty</channel>
 <channel site="mytelly.co.uk" site_id="2257/qvc-extra" lang="en" xmltv_id="QVCExtra.uk">QVC Extra</channel>
@@ -1161,8 +1157,6 @@
 <channel site="sky.com" site_id="GB#1041" lang="en" xmltv_id="PanjabTV.uk">Panjab TV</channel>
 <channel site="sky.com" site_id="GB#3355" lang="en" xmltv_id="SangatTV.uk">Sangat</channel>
 <channel site="sky.com" site_id="GB#4408" lang="en" xmltv_id="TakbeerTV.uk">Takbeer TV</channel>
-<channel site="sky.com" site_id="GB#5426" lang="en" xmltv_id="TVOne.uk">TV One</channel>
-<channel site="sky.com" site_id="GB#3825" lang="en" xmltv_id="UAlibi.uk">U&amp;Alibi HD</channel>
 <channel site="sky.com" site_id="IT#5549" lang="it" xmltv_id="BeJoykids.it">BeJoy.kids</channel>
 <channel site="sky.com" site_id="IT#826" lang="it" xmltv_id="CameradeiDeputati.it">Camera dei Deputati</channel>
 <channel site="sky.com" site_id="IT#5418" lang="it" xmltv_id="ItalianFishingTV.it">Italian Fishing Tv</channel>
