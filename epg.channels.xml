@@ -58,6 +58,7 @@
 <channel site="canalplus.com" site_id="#613" lang="fr" xmltv_id="Mangas.fr">MANGAS</channel>
 <channel site="canalplus.com" site_id="#580" lang="fr" xmltv_id="Melody.fr">MELODY</channel>
 <channel site="canalplus.com" site_id="#268" lang="fr" xmltv_id="MezzoLive.fr">MEZZO LIVE</channel>
+<channel site="canalplus.com" site_id="#819" lang="fr" xmltv_id="MGGTV.fr">MGG TV</channel>
 <channel site="canalplus.com" site_id="#470" lang="fr" xmltv_id="MTV.fr">MTV</channel>
 <channel site="canalplus.com" site_id="#591" lang="fr" xmltv_id="Nickelodeon.fr">NICKELODEON</channel>
 <channel site="canalplus.com" site_id="#593" lang="fr" xmltv_id="NickelodeonJunior.fr">NICKELODEON JUNIOR</channel>
@@ -222,7 +223,6 @@
 <channel site="epg.iptvx.one" site_id="mtv-de" lang="ru" xmltv_id="MTV.de">MTV DE</channel>
 <channel site="epg.iptvx.one" site_id="mtv-live-us" lang="ru" xmltv_id="MTVLive.us">MTV Live [US]</channel>
 <channel site="epg.iptvx.one" site_id="nautical-channel" lang="ru" xmltv_id="NauticalChannel.it">Nautical Channel</channel>
-<channel site="epg.iptvx.one" site_id="nfl-network-us" lang="ru" xmltv_id="NFLNetwork.us">NFL Network [US]</channel>
 <channel site="epg.iptvx.one" site_id="nhl-network-us" lang="ru" xmltv_id="NHLNetwork.us">NHL Network [US]</channel>
 <channel site="epg.iptvx.one" site_id="nicktoons" lang="ru" xmltv_id="Nicktoons.us">Nicktoons</channel>
 <channel site="epg.iptvx.one" site_id="now-rock" lang="ru" xmltv_id="NOWRock.uk">Now Rock</channel>
@@ -265,6 +265,7 @@
 <channel site="freeview.co.uk" site_id="64257#14448" lang="en" xmltv_id="TrueCrime.uk">TRUE CRIME</channel>
 <channel site="freeview.co.uk" site_id="64377#30465" lang="en" xmltv_id="TVWarehouse.uk">TV Warehouse+1</channel>
 <channel site="freeview.co.uk" site_id="64257#14464" lang="en" xmltv_id="WildEarth.za">WildEarth</channel>
+<channel site="gatotv.com" site_id="amc_espana" lang="es" xmltv_id="AMCEurope.uk">Canal AMC (España)</channel>
 <channel site="gatotv.com" site_id="axn_andes" lang="es" xmltv_id="AXNLatinAmerica.us">Canal AXN (Andes)</channel>
 <channel site="gatotv.com" site_id="babyfirst_tv" lang="es" xmltv_id="BabyFirst.us">Canal BabyFirst TV</channel>
 <channel site="gatotv.com" site_id="cartoon_network_mexico" lang="es" xmltv_id="CartoonNetworkLatinAmerica.us">Canal Cartoon Network (México)</channel>
@@ -1017,6 +1018,7 @@
 <channel site="melita.com" site_id="80429c96-4a21-43a5-8380-ce83e3c42153" lang="it" xmltv_id="ClassTVModa.it">TV Moda</channel>
 <channel site="melita.com" site_id="dac0cc07-c3f1-4753-a1b6-fd9465ba2e20" lang="en" xmltv_id="CartoonitoCEE.uk">Boomerang</channel>
 <channel site="meo.pt" site_id="CART" lang="pt" xmltv_id="CartoonNetworkWesternEurope.uk">Cartoon Network</channel>
+<channel site="meo.pt" site_id="M6" lang="pt" xmltv_id="M6International.fr">M6</channel>
 <channel site="meo.pt" site_id="MCMTHD" lang="pt" xmltv_id="MCMTop.fr">MCM Top</channel>
 <channel site="meuguia.tv" site_id="135" lang="pt" xmltv_id="Combate.br">Combate</channel>
 <channel site="meuguia.tv" site_id="DTU" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us">Discovery Turbo</channel>
@@ -1024,6 +1026,7 @@
 <channel site="meuguia.tv" site_id="MGM" lang="pt" xmltv_id="AMCLatinAmerica.us">AMC</channel>
 <channel site="meuguia.tv" site_id="TNS" lang="pt" xmltv_id="TNTSeriesLatinAmerica.us">TNT Séries</channel>
 <channel site="mi.tv" site_id="ar#food-network" lang="es" xmltv_id="FoodNetworkLatinAmerica.us">Food Network</channel>
+<channel site="mi.tv" site_id="ar#fx-movies" lang="es" xmltv_id="FXM.us">FX Movies</channel>
 <channel site="mi.tv" site_id="ar#hola-tv" lang="es" xmltv_id="HolaTVLatinAmerica.us">Hola TV</channel>
 <channel site="mi.tv" site_id="ar#nick-jr" lang="es" xmltv_id="NickJrLatinAmerica.us">Nick Jr.</channel>
 <channel site="mi.tv" site_id="ar#sony" lang="es" xmltv_id="SonyChannelAndes.us">Sony</channel>
@@ -1252,6 +1255,7 @@
 <channel site="tvguide.com" site_id="9200002886" lang="en" xmltv_id="Bravo.us">Bravo</channel>
 <channel site="tvguide.com" site_id="9200004290" lang="en" xmltv_id="DiscoveryFamily.us">Discovery Family</channel>
 <channel site="tvguide.com" site_id="9200004303" lang="en" xmltv_id="IFC.us">IFC</channel>
+<channel site="tvguide.com" site_id="9200004852" lang="en" xmltv_id="DisneyXD.us">Disney XD</channel>
 <channel site="tvguide.com" site_id="9200006942" lang="en" xmltv_id="Freeform.us">Freeform</channel>
 <channel site="tvguide.com" site_id="9200006974" lang="en" xmltv_id="TeenNick.us">TeenNick</channel>
 <channel site="tvguide.com" site_id="9200006977" lang="en" xmltv_id="StarzKidsFamily.us">STARZ Kids &amp; Family</channel>
@@ -1264,8 +1268,10 @@
 <channel site="tvguide.com" site_id="9200018188" lang="en" xmltv_id="WeTV.us">WE tv</channel>
 <channel site="tvguide.com" site_id="9200018475" lang="en" xmltv_id="DisneyChannel.us">Disney</channel>
 <channel site="tvguide.com" site_id="9200018514" lang="en" xmltv_id="CBS.us">CBS National</channel>
+<channel site="tvguide.com" site_id="9200018644" lang="en" xmltv_id="FXX.us">FXX</channel>
 <channel site="tvguide.com" site_id="9200019858" lang="en" xmltv_id="GameShowNetwork.us">Game Show Network</channel>
 <channel site="tvguide.com" site_id="9200020452" lang="en" xmltv_id="Lifetime.us">Lifetime</channel>
+<channel site="tvguide.com" site_id="9200020460" lang="en" xmltv_id="FYI.us">FYI</channel>
 <channel site="tvguide.com" site_id="9233001847" lang="en" xmltv_id="MNT.us">MyNetworkTV National</channel>
 <channel site="tvguide.com" site_id="9233002271" lang="en" xmltv_id="Fox.us">FOX</channel>
 <channel site="tvguide.com" site_id="9233002310" lang="en" xmltv_id="NationalGeographic.us">National Geographic</channel>
@@ -1276,6 +1282,7 @@
 <channel site="tvguide.com" site_id="9233008440" lang="en" xmltv_id="FoxSports1.us">FOX Sports 1</channel>
 <channel site="tvguide.com" site_id="9233008517" lang="en" xmltv_id="SECNetwork.us">SEC Network</channel>
 <channel site="tvguide.com" site_id="9233009788" lang="en" xmltv_id="DisneyJunior.us">Disney Junior</channel>
+<channel site="tvguide.com" site_id="9233009825" lang="en" xmltv_id="LifetimeMovies.us">LMN</channel>
 <channel site="tvguide.com" site_id="9233009876" lang="en" xmltv_id="NBC.us">NBC National</channel>
 <channel site="tvguide.com" site_id="9233011398" lang="en" xmltv_id="TheCW.us">CW Network National</channel>
 <channel site="tvguide.com" site_id="9233011488" lang="en" xmltv_id="Fuse.us">Fuse HD</channel>
