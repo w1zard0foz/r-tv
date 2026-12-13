@@ -265,7 +265,6 @@
 <channel site="freeview.co.uk" site_id="64257#14448" lang="en" xmltv_id="TrueCrime.uk">TRUE CRIME</channel>
 <channel site="freeview.co.uk" site_id="64377#30465" lang="en" xmltv_id="TVWarehouse.uk">TV Warehouse+1</channel>
 <channel site="freeview.co.uk" site_id="64257#14464" lang="en" xmltv_id="WildEarth.za">WildEarth</channel>
-<channel site="gatotv.com" site_id="amc_espana" lang="es" xmltv_id="AMCEurope.uk">Canal AMC (España)</channel>
 <channel site="gatotv.com" site_id="axn_andes" lang="es" xmltv_id="AXNLatinAmerica.us">Canal AXN (Andes)</channel>
 <channel site="gatotv.com" site_id="babyfirst_tv" lang="es" xmltv_id="BabyFirst.us">Canal BabyFirst TV</channel>
 <channel site="gatotv.com" site_id="cartoon_network_mexico" lang="es" xmltv_id="CartoonNetworkLatinAmerica.us">Canal Cartoon Network (México)</channel>
@@ -349,13 +348,13 @@
 <channel site="guida.tv" site_id="83837049/sky-sport-f1" lang="it" xmltv_id="SkySportF1.it">Sky Sport F1</channel>
 <channel site="guidatv.sky.it" site_id="DTH#462" lang="it" xmltv_id="DeejayTV.it">Deejay TV</channel>
 <channel site="guidatv.sky.it" site_id="DTH#6611" lang="it" xmltv_id="HorseTV.it">Horse TV HD</channel>
-<channel site="guidatv.sky.it" site_id="DTH#6626" lang="it" xmltv_id="QVC.it">QVC</channel>
 <channel site="guidatv.sky.it" site_id="DTH#7587" lang="it" xmltv_id="ACISportTV.it">ACI Sport TV</channel>
 <channel site="guidatv.sky.it" site_id="DTH#10033" lang="it" xmltv_id="RadioItaliaTrendTV.it">Radio Italia Trend Tv HD</channel>
 <channel site="guidatv.sky.it" site_id="DTH#10468" lang="it" xmltv_id="TopCrime.it">TOPcrime HD</channel>
 <channel site="guidatv.sky.it" site_id="DTH#10616" lang="it" xmltv_id="Radiofreccia.it">RADIOFRECCIA HD</channel>
-<channel site="guidatv.sky.it" site_id="DTH#11278" lang="it" xmltv_id="BikeChannel.it">BIKE</channel>
 <channel site="guidatv.sky.it" site_id="DTH#11712" lang="it" xmltv_id="Value24TV.it">VALUE 24 TV</channel>
+<channel site="guidatv.sky.it" site_id="DTH#11430" lang="it" xmltv_id="La7Cinema.it">LA7CINEMA</channel>
+<channel site="guidatv.sky.it" site_id="DTH#12131" lang="it" xmltv_id="DiscoveryTurbo.it">Discovery Turbo</channel>
 <channel site="horizon.tv" site_id="10091" lang="cs" xmltv_id="CartoonNetworkCEE.uk">Cartoon Network HD</channel>
 <channel site="horizon.tv" site_id="10152" lang="sk" xmltv_id="EuronewsHungarian.fr">Euronews HU</channel>
 <channel site="horizon.tv" site_id="10164" lang="de" xmltv_id="WELT.de">WELT</channel>
@@ -1018,7 +1017,6 @@
 <channel site="melita.com" site_id="80429c96-4a21-43a5-8380-ce83e3c42153" lang="it" xmltv_id="ClassTVModa.it">TV Moda</channel>
 <channel site="melita.com" site_id="dac0cc07-c3f1-4753-a1b6-fd9465ba2e20" lang="en" xmltv_id="CartoonitoCEE.uk">Boomerang</channel>
 <channel site="meo.pt" site_id="CART" lang="pt" xmltv_id="CartoonNetworkWesternEurope.uk">Cartoon Network</channel>
-<channel site="meo.pt" site_id="M6" lang="pt" xmltv_id="M6International.fr">M6</channel>
 <channel site="meo.pt" site_id="MCMTHD" lang="pt" xmltv_id="MCMTop.fr">MCM Top</channel>
 <channel site="meuguia.tv" site_id="135" lang="pt" xmltv_id="Combate.br">Combate</channel>
 <channel site="meuguia.tv" site_id="DTU" lang="pt" xmltv_id="DiscoveryTurboLatinAmerica.us">Discovery Turbo</channel>
@@ -1091,6 +1089,7 @@
 <channel site="programtv.onet.pl" site_id="muenchen-tv-486" lang="de" xmltv_id="MunchenTV.de">muenchen.tv</channel>
 <channel site="programtv.onet.pl" site_id="qvc-397" lang="de" xmltv_id="QVC.de">QVC</channel>
 <channel site="programtv.onet.pl" site_id="sport-1-362" lang="de" xmltv_id="Sport1.de">Sport 1</channel>
+<channel site="riahstudio.github.io" site_id="RiahTV.us" lang="en" xmltv_id="RiahTV.us">Riah TV</channel>
 <channel site="rts.ch" site_id="5d332a26e06d08eec8ad385d566187df72955623" lang="fr" xmltv_id="RTSInfo.ch">RTS Info</channel>
 <channel site="sat.tv" site_id="1#33#Al Horreya TV" lang="en" xmltv_id="AlHorreyaTV.us">Al Horreya TV</channel>
 <channel site="sat.tv" site_id="1#33#Al Mahdi TV" lang="en" xmltv_id="AlMahdiTV.us">Al Mahdi TV</channel>
@@ -1162,11 +1161,11 @@
 <channel site="sky.com" site_id="IT#5418" lang="it" xmltv_id="ItalianFishingTV.it">Italian Fishing Tv</channel>
 <channel site="sky.com" site_id="IT#5508" lang="it" xmltv_id="Juwelo.it">JUWELO</channel>
 <channel site="sky.com" site_id="IT#976" lang="it" xmltv_id="KissKissTV.it">Kiss Kiss Tv HD</channel>
-<channel site="sky.com" site_id="IT#5503" lang="it" xmltv_id="La7Cinema.it">LA7CINEMA</channel>
 <channel site="sky.com" site_id="IT#5429" lang="it" xmltv_id="LaCTV.it">LaC Sat</channel>
 <channel site="sky.com" site_id="IT#2213" lang="it" xmltv_id="OrlerTV.it">Orler TV</channel>
 <channel site="sky.com" site_id="IT#860" lang="it" xmltv_id="PadrePioTV.it">TelePadrePio HD</channel>
 <channel site="sky.com" site_id="IT#5428" lang="it" xmltv_id="ParolediVita.it">Parole di Vita</channel>
+<channel site="sky.com" site_id="IT#6606" lang="it" xmltv_id="QVC.it">QVC</channel>
 <channel site="sky.com" site_id="IT#5457" lang="it" xmltv_id="RadioZeta.it">RADIO ZETA HD</channel>
 <channel site="sky.com" site_id="IT#5480" lang="it" xmltv_id="RDSSocialTV.it">RDS Social TV</channel>
 <channel site="sky.com" site_id="IT#5416" lang="it" xmltv_id="RTL1025Caliente.it">RTL 102.5 Caliente</channel>
@@ -1228,6 +1227,7 @@
 <channel site="tv.blue.ch" site_id="1790" lang="de" xmltv_id="OneMusicTelevision.de">One Music Television</channel>
 <channel site="tv.blue.ch" site_id="1811" lang="it" xmltv_id="GOTVCanale163.it">GO-TV Canale 63</channel>
 <channel site="tv.blue.ch" site_id="2049" lang="it" xmltv_id="SportitaliaSolocalcio.it">SI Solocalcio</channel>
+<channel site="tv.blue.ch" site_id="2054" lang="it" xmltv_id="BikeChannel.it">Bike Channel</channel>
 <channel site="tv.blue.ch" site_id="2060" lang="it" xmltv_id="TrentinoTV.it">Trentino TV</channel>
 <channel site="tv.blue.ch" site_id="2077" lang="de" xmltv_id="ImmaculataTV.ch">I-TV</channel>
 <channel site="tv.blue.ch" site_id="2096" lang="fr" xmltv_id="RhoneTV.ch">Rhône TV</channel>
