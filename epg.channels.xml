@@ -14,7 +14,6 @@
 <channel site="bein.com" site_id="entertainment#28" lang="en" xmltv_id="DiscoveryChannelMiddleEastAfrica.us">28</channel>
 <channel site="beinsports.com" site_id="1ACADCF1-DFAC-480B-872C-53D51FE1B45D" lang="en" xmltv_id="beINSPORTSXTRA.us">beIN SPORTS XTRA</channel>
 <channel site="beinsports.com" site_id="5223E3D7-FB4E-4155-885A-9165996B22FA" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us">beIN SPORTS XTRA ñ</channel>
-<channel site="beinsports.com" site_id="C244C48D-3B54-406A-94C9-D63B16318267" lang="en" xmltv_id="beINSportsUSA.us">beIN SPORTS</channel>
 <channel site="cableplus.com.uy" site_id="62" lang="es" xmltv_id="CNNenEspanol.us">CNN EN ESPAÑOL</channel>
 <channel site="cableplus.com.uy" site_id="880" lang="es" xmltv_id="Tooncast.us">TOONCAST</channel>
 <channel site="cableplus.com.uy" site_id="1378" lang="es" xmltv_id="HBOPopLatinAmerica.us">HBO POP</channel>
@@ -232,7 +231,6 @@
 <channel site="epg.iptvx.one" site_id="tele5" lang="ru" xmltv_id="TELE5.de">Tele 5</channel>
 <channel site="epg.iptvx.one" site_id="trace-sport-stars" lang="ru" xmltv_id="TraceSportStars.fr">Trace Sport Stars</channel>
 <channel site="epg.iptvx.one" site_id="tri-angela" lang="ru" xmltv_id="3ABNRussia.ru">Три Ангела</channel>
-<channel site="epg.iptvx.one" site_id="tsn4-ca" lang="ru" xmltv_id="TSN4.ca">TSN4</channel>
 <channel site="epg.iptvx.one" site_id="vh1-european" lang="ru" xmltv_id="VH1.us">VH1</channel>
 <channel site="epg.iptvx.one" site_id="zdf" lang="ru" xmltv_id="ZDF.de">ZDF</channel>
 <channel site="foxtel.com.au" site_id="EXPO/EXP" lang="en" xmltv_id="ExpoChannel.au">EXPO</channel>
@@ -343,6 +341,7 @@
 <channel site="guida.tv" site_id="82658486/radionorba-tv" lang="it" xmltv_id="RadioNorbaTV.it">Radionorba TV</channel>
 <channel site="guida.tv" site_id="82847384/real-time" lang="it" xmltv_id="RealTime.it">Real Time</channel>
 <channel site="guida.tv" site_id="82847673/rtl-1025" lang="it" xmltv_id="RTL1025TV.it">RTL 102.5</channel>
+<channel site="guida.tv" site_id="82898979/rai-yoyo" lang="it" xmltv_id="RaiYoyo.it">Rai YoYo</channel>
 <channel site="guida.tv" site_id="83495451/euronews" lang="it" xmltv_id="EuronewsItalian.fr">Euronews</channel>
 <channel site="guida.tv" site_id="83807384/sport-italia" lang="it" xmltv_id="Sportitalia.it">Sport Italia</channel>
 <channel site="guida.tv" site_id="83837049/sky-sport-f1" lang="it" xmltv_id="SkySportF1.it">Sky Sport F1</channel>
@@ -1012,6 +1011,7 @@
 <channel site="maxstream.tv" site_id="0_84kdjuht" lang="id" xmltv_id="CBeebiesAsia.uk">CBeebies</channel>
 <channel site="maxstream.tv" site_id="0_enfa8a2h" lang="id" xmltv_id="DaVinciAsia.de">Da Vinci Learning</channel>
 <channel site="maxstream.tv" site_id="0_h4cdmhi1" lang="id" xmltv_id="DreamWorksChannelAsia.us">DreamWorks</channel>
+<channel site="melita.com" site_id="4cc8d963-e42b-431e-b4d0-730da5505f21" lang="en" xmltv_id="CartoonNetworkMENA.uk">Cartoon Network</channel>
 <channel site="melita.com" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f" lang="en" xmltv_id="DisneyChannelEMEA.uk">Disney Channel</channel>
 <channel site="melita.com" site_id="024900dd-988d-4875-b86d-b1615556dfe4" lang="en" xmltv_id="GODTV.uk">GOD TV</channel>
 <channel site="melita.com" site_id="80429c96-4a21-43a5-8380-ce83e3c42153" lang="it" xmltv_id="ClassTVModa.it">TV Moda</channel>
