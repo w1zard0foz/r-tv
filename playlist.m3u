@@ -511,6 +511,8 @@ http://rtmp.smartstream.video:1935/capco/tv29/playlist.m3u8
 https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 #EXTINF:-1 tvg-id="TVOKids.ca" group-title="🇨🇦 Canada",TVOKids (720p)
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" group-title="🇨🇦 Canada",Planete+ Canada
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-id="48Hours.us" group-title="🇨🇦 Canada",48 Hours
 https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1 group-title="🇨🇦 Canada",All My Children
@@ -2675,6 +2677,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
 https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
 #EXTINF:-1 tvg-id="MCMTop.fr" group-title="🇫🇷 France",MCM Top (576p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="M6International.fr" group-title="🇫🇷 France",M6 International
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="🇫🇷 France",Euronews Spanish (1080p)
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="4Afghanistan.fr" group-title="🇫🇷 France",4 Afghanistan
 https://4afghls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Kurd.fr" group-title="🇫🇷 France",4 Kurd
@@ -3755,6 +3761,8 @@ https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 https://tinyurl.com/RadioTVSerieA
 #EXTINF:-1 tvg-id="RaiYoyo.it" group-title="🇮🇹 Italy",Rai Yoyo (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV.it" group-title="🇮🇹 Italy",MTV
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="16AnnieIncinta.de" group-title="🇮🇹 Italy",16 Anni e Incinta
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
 #EXTINF:-1 group-title="🇮🇹 Italy",Affare Fatto
@@ -4609,6 +4617,16 @@ http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a006
 https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk" group-title="🇬🇧 United Kingdom",Cartoon Network MENA (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk" group-title="🇬🇧 United Kingdom",BBC Earth Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk" group-title="🇬🇧 United Kingdom",National Geographic Middle East (540p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk" group-title="🇬🇧 United Kingdom",National Geographic Wild Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk" group-title="🇬🇧 United Kingdom",Travel Channel EMEA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk" group-title="🇬🇧 United Kingdom",Cartoonito MENA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCArabic.uk" group-title="🇬🇧 United Kingdom",BBC Arabic (720p)
@@ -6245,8 +6263,6 @@ http://168.196.127.137:6001/play/a097/index.m3u8
 http://209.61.12.77:9000/play/a08v/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" group-title="🇺🇸 United States",Discovery World Brazil (720p) [Geo-blocked]
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us" group-title="🇺🇸 United States",Disney Channel (720p)
-http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" group-title="🇺🇸 United States",Disney Channel Latin America (720p)
 http://190.14.10.19:16000/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar" group-title="🇺🇸 United States",Disney Jr. Latin America (1080p)
@@ -6551,7 +6567,7 @@ http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
 http://190.93.224.42/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us" group-title="🇺🇸 United States",History Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
-#EXTINF:-1 tvg-id="HLN.us" group-title="🇺🇸 United States",HLN (720p)
+#EXTINF:-1 tvg-id="HLN.us" group-title="🇺🇸 United States",HLN (1080p)
 http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTINF:-1 tvg-id="HMIPROMZNEWS.us" group-title="🇺🇸 United States",HMI PROMZ NEWS (720p)
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
@@ -7867,7 +7883,7 @@ https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8
 http://190.60.41.52:25000/play/a05j/index.m3u8
 #EXTINF:-1 tvg-id="HorizonsWild.us" group-title="🇺🇸 United States",Horizons Wild (1080p)
 http://190.60.41.52:25000/play/a05m/index.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD (1080p)
+#EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD (720p)
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
 #EXTINF:-1 tvg-id="FXM.us" group-title="🇺🇸 United States",FXM (1080p)
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30
@@ -7885,6 +7901,50 @@ https://ca1.buximedia.com/coa/alkalema/index.m3u8
 https://jmp2.uk/stvp-USBD42000073E
 #EXTINF:-1 tvg-id="UncionTV.us" group-title="🇺🇸 United States",Uncion TV (1080p)
 https://edge.enhdtv.com/unciontv/index.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" group-title="🇺🇸 United States",TNT Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" group-title="🇺🇸 United States",TLC Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" group-title="🇺🇸 United States",Discovery Channel Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" group-title="🇺🇸 United States",Discovery Kids Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" group-title="🇺🇸 United States",Discovery Science Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryWorld.us" group-title="🇺🇸 United States",Discovery World Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" group-title="🇺🇸 United States",Discovery Turbo Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us" group-title="🇺🇸 United States",HGTV Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" group-title="🇺🇸 United States",Cartoon Network Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" group-title="🇺🇸 United States",Cartoonito Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us" group-title="🇺🇸 United States",Tooncast Brazil (720p)
+https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us" group-title="🇺🇸 United States",TCM Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AELatinAmerica.us" group-title="🇺🇸 United States",A&E Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us" group-title="🇺🇸 United States",Warner Channel Brazil (720p)
+https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TLCArabia.us" group-title="🇺🇸 United States",TLC Arabia (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" group-title="🇺🇸 United States",Food Network EMEA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="HGTVArabia.us" group-title="🇺🇸 United States",HGTV Arabia (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
+#EXTINF:-1 tvg-id="SmurfTV.us" group-title="🇺🇸 United States",Smurf TV (1080p)
+https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.us" group-title="🇺🇸 United States",TNT Novelas Brazil (720p)
+https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" group-title="🇺🇸 United States",TNT Series Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" group-title="🇺🇸 United States",Investigation Discovery Europe (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD (720p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)
@@ -12407,6 +12467,8 @@ https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_500.m3u8
 http://138.121.15.230:9002/FRANCE-24/index.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="📰 International News",France 24 Spanish (720p)
 https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="📰 International News",Euronews Spanish (1080p)
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr" group-title="📰 International News",Euronews French (720p)
 https://jmp2.uk/plu-60d35bcaf1ff4a00078af0a6.m3u8
 #EXTINF:-1 tvg-id="CGTNFrench.cn" group-title="📰 International News",CGTN Français (1080p)
