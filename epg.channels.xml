@@ -205,6 +205,7 @@
 <channel site="entertainment.ie" site_id="bbc-three" lang="en" xmltv_id="BBCThree.uk">BBC Three</channel>
 <channel site="entertainment.ie" site_id="cbbc" lang="en" xmltv_id="CBBC.uk">CBBC</channel>
 <channel site="entertainment.ie" site_id="channel-4" lang="en" xmltv_id="Channel4.uk">Channel 4</channel>
+<channel site="entertainment.ie" site_id="dmax" lang="en" xmltv_id="DMAX.uk">DMAX</channel>
 <channel site="entertainment.ie" site_id="great-movies" lang="en" xmltv_id="GREATmovies.uk">Great! Movies</channel>
 <channel site="entertainment.ie" site_id="great-movies-romance" lang="en" xmltv_id="GREATromance.uk">Great! Movies Romance</channel>
 <channel site="entertainment.ie" site_id="sky-sports-football" lang="en" xmltv_id="SkySportsFootball.uk">Sky Sports Football</channel>
@@ -360,6 +361,7 @@
 <channel site="guidatv.sky.it" site_id="DTH#11712" lang="it" xmltv_id="Value24TV.it">VALUE 24 TV</channel>
 <channel site="guidatv.sky.it" site_id="DTH#11430" lang="it" xmltv_id="La7Cinema.it">LA7CINEMA</channel>
 <channel site="guidatv.sky.it" site_id="DTH#12131" lang="it" xmltv_id="DiscoveryTurbo.it">Discovery Turbo</channel>
+<channel site="horizon.tv" site_id="10049" lang="en" xmltv_id="AnimalPlanetEurope.uk">Animal Planet HD</channel>
 <channel site="horizon.tv" site_id="10091" lang="cs" xmltv_id="CartoonNetworkCEE.uk">Cartoon Network HD</channel>
 <channel site="horizon.tv" site_id="10152" lang="sk" xmltv_id="EuronewsHungarian.fr">Euronews HU</channel>
 <channel site="horizon.tv" site_id="10164" lang="de" xmltv_id="WELT.de">WELT</channel>
@@ -1294,8 +1296,10 @@
 <channel site="tvguide.com" site_id="9233009876" lang="en" xmltv_id="NBC.us">NBC National</channel>
 <channel site="tvguide.com" site_id="9233011398" lang="en" xmltv_id="TheCW.us">CW Network National</channel>
 <channel site="tvguide.com" site_id="9233011488" lang="en" xmltv_id="Fuse.us">Fuse HD</channel>
+<channel site="tvguide.com" site_id="9233011931" lang="en" xmltv_id="CinemaxClassics.us">Cinemax Classics</channel>
 <channel site="tvguide.com" site_id="9233013810" lang="en" xmltv_id="ParamountNetwork.us">Paramount Network</channel>
 <channel site="tvguide.com" site_id="9233013815" lang="en" xmltv_id="TheWeatherChannel.us">The Weather</channel>
+<channel site="tvguide.com" site_id="9233015766" lang="en" xmltv_id="CinemaxHits.us">Cinemax Hits</channel>
 <channel site="tvguide.com" site_id="9233015768" lang="en" xmltv_id="AmericanHeroesChannel.us">American Heroes</channel>
 <channel site="tvguide.com" site_id="9233015844" lang="en" xmltv_id="Boomerang.us">Boomerang</channel>
 <channel site="tvguide.myjcom.jp" site_id="120_104_65406" lang="ja" xmltv_id="TV5MondePacific.fr">ＴＶ５ＭＯＮＤＥ</channel>
