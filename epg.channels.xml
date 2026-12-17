@@ -194,20 +194,31 @@
 <channel site="distro.tv" site_id="144408" lang="en" xmltv_id="WineWatchesWhiskey.us">Wine, Watches &amp; Whiskey</channel>
 <channel site="distro.tv" site_id="144409" lang="en" xmltv_id="OnTV4U.us">ONTV4U</channel>
 <channel site="dsmart.com.tr" site_id="5dfc9faacfef0b201d2246b5" lang="tr" xmltv_id="LoveNature.ca">Love Nature</channel>
+<channel site="dsmart.com.tr" site_id="58d29bb0eefad3db9c6062b9" lang="tr" xmltv_id="Cartoonito.uk">Cartoonito</channel>
 <channel site="dsmart.com.tr" site_id="58d29bb0eefad3db9c60626e" lang="tr" xmltv_id="NBATV.us">NBA TV</channel>
 <channel site="dsmart.com.tr" site_id="58d29bb0eefad3db9c60628e" lang="tr" xmltv_id="InvestigationDiscoveryEurope.us">Discovery ID</channel>
 <channel site="dsmart.com.tr" site_id="58d29bb0eefad3db9c606269" lang="tr" xmltv_id="FX.us">FX</channel>
 <channel site="dstv.com" site_id="nga#348" lang="en" xmltv_id="EWTN.us">Eternal Word Television Network</channel>
 <channel site="dstv.com" site_id="zaf#179" lang="en" xmltv_id="TravelChannelEMEA.uk">Travel Channel</channel>
 <channel site="elcinema.com" site_id="1275" lang="ar" xmltv_id="NationalGeographicMiddleEast.uk">ناشيونال جيوجرافيك</channel>
+<channel site="entertainment.ie" site_id="animal-planet" lang="en" xmltv_id="AnimalPlanet.uk">Animal Planet</channel>
 <channel site="entertainment.ie" site_id="bbc-four" lang="en" xmltv_id="BBCFour.uk">BBC Four</channel>
 <channel site="entertainment.ie" site_id="bbc-one-ni" lang="en" xmltv_id="BBCOne.uk">BBC One NI</channel>
 <channel site="entertainment.ie" site_id="bbc-three" lang="en" xmltv_id="BBCThree.uk">BBC Three</channel>
+<channel site="entertainment.ie" site_id="boomerang" lang="en" xmltv_id="Boomerang.uk">Boomerang</channel>
+<channel site="entertainment.ie" site_id="cartoon-network" lang="en" xmltv_id="CartoonNetwork.uk">Cartoon Network</channel>
 <channel site="entertainment.ie" site_id="cbbc" lang="en" xmltv_id="CBBC.uk">CBBC</channel>
 <channel site="entertainment.ie" site_id="channel-4" lang="en" xmltv_id="Channel4.uk">Channel 4</channel>
+<channel site="entertainment.ie" site_id="comedy-central" lang="en" xmltv_id="ComedyCentral.uk">Comedy Central</channel>
+<channel site="entertainment.ie" site_id="discovery-channel" lang="en" xmltv_id="DiscoveryChannel.uk">Discovery Channel</channel>
 <channel site="entertainment.ie" site_id="dmax" lang="en" xmltv_id="DMAX.uk">DMAX</channel>
 <channel site="entertainment.ie" site_id="great-movies" lang="en" xmltv_id="GREATmovies.uk">Great! Movies</channel>
 <channel site="entertainment.ie" site_id="great-movies-romance" lang="en" xmltv_id="GREATromance.uk">Great! Movies Romance</channel>
+<channel site="entertainment.ie" site_id="itv2" lang="en" xmltv_id="ITV2.uk">ITV2</channel>
+<channel site="entertainment.ie" site_id="itv3" lang="en" xmltv_id="ITV3.uk">ITV3</channel>
+<channel site="entertainment.ie" site_id="itv4" lang="en" xmltv_id="ITV4.uk">ITV4</channel>
+<channel site="entertainment.ie" site_id="mtv" lang="en" xmltv_id="MTV.uk">MTV</channel>
+<channel site="entertainment.ie" site_id="nickelodeon" lang="en" xmltv_id="Nickelodeon.uk">Nickelodeon</channel>
 <channel site="entertainment.ie" site_id="sky-sports-football" lang="en" xmltv_id="SkySportsFootball.uk">Sky Sports Football</channel>
 <channel site="epg.iptvx.one" site_id="abc-news-live-us" lang="ru" xmltv_id="ABCNewsLive.us">ABC News Live [US]</channel>
 <channel site="epg.iptvx.one" site_id="cartoon-network" lang="ru" xmltv_id="CartoonNetwork.us">Cartoon Network</channel>
@@ -252,6 +263,7 @@
 <channel site="freeview.co.uk" site_id="64257#27360" lang="en" xmltv_id="GBNews.uk">GB News</channel>
 <channel site="freeview.co.uk" site_id="64257#24448" lang="en" xmltv_id="GemsTV.uk">Gemporia</channel>
 <channel site="freeview.co.uk" site_id="64257#27840" lang="en" xmltv_id="HobbyMaker.uk">HobbyMaker</channel>
+<channel site="freeview.co.uk" site_id="64304#8257" lang="en" xmltv_id="ITV1.uk">ITV1</channel>
 <channel site="freeview.co.uk" site_id="64257#16200" lang="en" xmltv_id="KetchupTV.us">Ketchup TV</channel>
 <channel site="freeview.co.uk" site_id="64275#32839" lang="en" xmltv_id="LatestTV.uk">Latest TV</channel>
 <channel site="freeview.co.uk" site_id="64257#13144" lang="en" xmltv_id="MBC.uk">MBC</channel>
@@ -338,6 +350,7 @@
 <channel site="guida.tv" site_id="73846767/comedy-central" lang="it" xmltv_id="ComedyCentral.it">Comedy Central</channel>
 <channel site="guida.tv" site_id="73847873/nickelodeon" lang="it" xmltv_id="Nickelodeon.it">Nickelodeon</channel>
 <channel site="guida.tv" site_id="73847874/nick-jr" lang="it" xmltv_id="NickJr.it">Nick Jr.</channel>
+<channel site="guida.tv" site_id="76655373/la-5" lang="it" xmltv_id="La5.it">La 5</channel>
 <channel site="guida.tv" site_id="76655568/la7d" lang="it" xmltv_id="LA7d.it">La7d</channel>
 <channel site="guida.tv" site_id="77686988/mediaset-extra" lang="it" xmltv_id="MediasetExtra.it">Mediaset Extra</channel>
 <channel site="guida.tv" site_id="77688384/mediaset-20" lang="it" xmltv_id="20.it">Mediaset 20</channel>
@@ -354,7 +367,9 @@
 <channel site="guidatv.sky.it" site_id="DTH#462" lang="it" xmltv_id="DeejayTV.it">Deejay TV</channel>
 <channel site="guidatv.sky.it" site_id="DTH#6611" lang="it" xmltv_id="HorseTV.it">Horse TV HD</channel>
 <channel site="guidatv.sky.it" site_id="DTH#7587" lang="it" xmltv_id="ACISportTV.it">ACI Sport TV</channel>
+<channel site="guidatv.sky.it" site_id="DTH#8293" lang="it" xmltv_id="EQUtv.it">EQUtv</channel>
 <channel site="guidatv.sky.it" site_id="DTH#9195" lang="it" xmltv_id="MTV.it">MTV HD</channel>
+<channel site="guidatv.sky.it" site_id="DTH#9833" lang="it" xmltv_id="RadioItaliaTV.it">Radio Italia TV HD</channel>
 <channel site="guidatv.sky.it" site_id="DTH#10033" lang="it" xmltv_id="RadioItaliaTrendTV.it">Radio Italia Trend Tv HD</channel>
 <channel site="guidatv.sky.it" site_id="DTH#10468" lang="it" xmltv_id="TopCrime.it">TOPcrime HD</channel>
 <channel site="guidatv.sky.it" site_id="DTH#10616" lang="it" xmltv_id="Radiofreccia.it">RADIOFRECCIA HD</channel>
@@ -1020,6 +1035,7 @@
 <channel site="maxstream.tv" site_id="0_enfa8a2h" lang="id" xmltv_id="DaVinciAsia.de">Da Vinci Learning</channel>
 <channel site="maxstream.tv" site_id="0_h4cdmhi1" lang="id" xmltv_id="DreamWorksChannelAsia.us">DreamWorks</channel>
 <channel site="melita.com" site_id="4cc8d963-e42b-431e-b4d0-730da5505f21" lang="en" xmltv_id="CartoonNetworkMENA.uk">Cartoon Network</channel>
+<channel site="melita.com" site_id="0101fb27-ba8e-4ab3-94fb-31bebe5cc594" lang="it" xmltv_id="CanaleItalia.it">Canale Italia</channel>
 <channel site="melita.com" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f" lang="en" xmltv_id="DisneyChannelEMEA.uk">Disney Channel</channel>
 <channel site="melita.com" site_id="024900dd-988d-4875-b86d-b1615556dfe4" lang="en" xmltv_id="GODTV.uk">GOD TV</channel>
 <channel site="melita.com" site_id="80429c96-4a21-43a5-8380-ce83e3c42153" lang="it" xmltv_id="ClassTVModa.it">TV Moda</channel>
@@ -1058,6 +1074,7 @@
 <channel site="mytelly.co.uk" site_id="2256/qvc-beauty" lang="en" xmltv_id="QVCBeauty.uk">QVC Beauty</channel>
 <channel site="mytelly.co.uk" site_id="2257/qvc-extra" lang="en" xmltv_id="QVCExtra.uk">QVC Extra</channel>
 <channel site="mytelly.co.uk" site_id="2259/qvc-style" lang="en" xmltv_id="QVCStyle.uk">QVC Style</channel>
+<channel site="mytelly.co.uk" site_id="2394/sky-kids" lang="en" xmltv_id="SkyKids.uk">Sky Kids</channel>
 <channel site="neo.io" site_id="adria" lang="sl" xmltv_id="AdriaMusicTelevision.de">Adria</channel>
 <channel site="neo.io" site_id="ewtn" lang="de" xmltv_id="EWTN.de">EWTN</channel>
 <channel site="neo.io" site_id="folx" lang="sl" xmltv_id="FolxMusicTelevision.de">Folx</channel>
