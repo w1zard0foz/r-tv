@@ -252,7 +252,6 @@
 <channel site="epg.iptvx.one" site_id="nautical-channel" lang="ru" xmltv_id="NauticalChannel.it">Nautical Channel</channel>
 <channel site="epg.iptvx.one" site_id="nfl-network-us" lang="ru" xmltv_id="NFLNetwork.us">NFL Network [US]</channel>
 <channel site="epg.iptvx.one" site_id="nhl-network-us" lang="ru" xmltv_id="NHLNetwork.us">NHL Network [US]</channel>
-<channel site="epg.iptvx.one" site_id="nickelodeon-ru" lang="ru" xmltv_id="Nickelodeon.us">Nickelodeon</channel>
 <channel site="epg.iptvx.one" site_id="nicktoons" lang="ru" xmltv_id="Nicktoons.us">Nicktoons</channel>
 <channel site="epg.iptvx.one" site_id="now-rock" lang="ru" xmltv_id="NOWRock.uk">Now Rock</channel>
 <channel site="epg.iptvx.one" site_id="rai-sport" lang="ru" xmltv_id="RaiSport.it">RAI Sport</channel>
@@ -1330,6 +1329,7 @@
 <channel site="tvguide.com" site_id="9200011769" lang="en" xmltv_id="Reelz.us">Reelz</channel>
 <channel site="tvguide.com" site_id="9200012085" lang="en" xmltv_id="CMT.us">CMT</channel>
 <channel site="tvguide.com" site_id="9200012343" lang="en" xmltv_id="E.us">E!</channel>
+<channel site="tvguide.com" site_id="9200012412" lang="en" xmltv_id="FanDuelTV.us">FanDuel TV</channel>
 <channel site="tvguide.com" site_id="9200014754" lang="en" xmltv_id="MTV.us">MTV</channel>
 <channel site="tvguide.com" site_id="9200016034" lang="en" xmltv_id="HallmarkChannel.us">Hallmark</channel>
 <channel site="tvguide.com" site_id="9200018188" lang="en" xmltv_id="WeTV.us">WE tv</channel>

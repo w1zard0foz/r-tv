@@ -2121,10 +2121,10 @@ https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/playlist.m3u8
 https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8
 #EXTINF:-1 tvg-id="YleTV1.fi" group-title="🇫🇮 Finland",Yle TV1 (720p)
 http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
-#EXTINF:-1 tvg-id="YleTV2.fi" group-title="🇫🇮 Finland",Yle TV2 (720p)
-http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
 #EXTINF:-1 tvg-id="YleTeemaFem.fi" group-title="🇫🇮 Finland",Yle Teema & Fem (1080p)
-http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+#EXTINF:-1 tvg-id="YleTV2.fi" group-title="🇫🇮 Finland",Yle TV2 (1080p)
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
 #EXTINF:-1 group-title="🇫🇮 Finland",5-Minute Craft (1080p)
 https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="🇫🇮 Finland",BBC Top Gear Finland (1080p)
@@ -2661,72 +2661,68 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlsaceInternational.fr" group-title="🇫🇷 France",TV Alsace International (1080p)
 https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr" group-title="🇫🇷 France",MCM Top (576p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="M6International.fr" group-title="🇫🇷 France",M6 International
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="🇫🇷 France",Euronews Spanish (1080p)
 https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr" group-title="🇫🇷 France",TCM Cinema (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
-#EXTINF:-1 tvg-id="RFMTV.fr" group-title="🇫🇷 France",RFM TV (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" group-title="🇫🇷 France",AnimationVideoPhoto WebTV (720p)
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="🇫🇷 France",France 24 English (1080p)
 https://france24.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-id="BerbereTV.fr" group-title="🇫🇷 France",Berbere TV (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlus.fr" group-title="🇫🇷 France",Canal+ (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" group-title="🇫🇷 France",Canal+ Box Office (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr" group-title="🇫🇷 France",Canal+ Docs (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr" group-title="🇫🇷 France",Canal+ Foot
-http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusEmotion.fr" group-title="🇫🇷 France",Cine+ Emotion (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr" group-title="🇫🇷 France",Cine+ Frisson (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr" group-title="🇫🇷 France",Discovery Channel
-http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-#EXTINF:-1 tvg-id="W9.fr" group-title="🇫🇷 France",W9 (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
-#EXTINF:-1 tvg-id="NovelasTV.fr" group-title="🇫🇷 France",Novelas TV (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
-#EXTINF:-1 tvg-id="TiJi.fr" group-title="🇫🇷 France",TiJi
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
-#EXTINF:-1 tvg-id="PiwiPlus.fr" group-title="🇫🇷 France",Piwi+ (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlus.fr" group-title="🇫🇷 France",Planete+ (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" group-title="🇫🇷 France",Planete+ Aventure (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" group-title="🇫🇷 France",Planete+ Crime (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
-#EXTINF:-1 tvg-id="RMCSport1.fr" group-title="🇫🇷 France",RMC Sport 1 (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.fr" group-title="🇫🇷 France",Teletoon+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
-#EXTINF:-1 tvg-id="M6Music.fr" group-title="🇫🇷 France",M6 Music (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
-#EXTINF:-1 tvg-id="arte.fr" group-title="🇫🇷 France",arte (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
-#EXTINF:-1 tvg-id="TV5Monde.fr" group-title="🇫🇷 France",TV5 Monde (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
-#EXTINF:-1 tvg-id="TMC.fr" group-title="🇫🇷 France",TMC (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
-#EXTINF:-1 tvg-id="CStar.fr" group-title="🇫🇷 France",C Star (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
-#EXTINF:-1 tvg-id="RMCStory.fr" group-title="🇫🇷 France",RMC Story (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_story/index.m3u8
-#EXTINF:-1 tvg-id="M6.fr" group-title="🇫🇷 France",M6 SD (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
 #EXTINF:-1 tvg-id="Mezzo.fr" group-title="🇫🇷 France",Mezzo (1080p)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.fr" group-title="🇫🇷 France",Warner TV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1 tvg-id="arte.fr" group-title="🇫🇷 France",arte (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
+#EXTINF:-1 tvg-id="BerbereTV.fr" group-title="🇫🇷 France",Berbere TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-id="CStar.fr" group-title="🇫🇷 France",C Star (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlus.fr" group-title="🇫🇷 France",Canal+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" group-title="🇫🇷 France",Canal+ Box Office (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" group-title="🇫🇷 France",Canal+ Docs (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr" group-title="🇫🇷 France",Canal+ Foot (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" group-title="🇫🇷 France",Cine+ Emotion (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" group-title="🇫🇷 France",Cine+ Frisson (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr" group-title="🇫🇷 France",Discovery Channel (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTINF:-1 tvg-id="M6.fr" group-title="🇫🇷 France",M6 SD (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr" group-title="🇫🇷 France",MCM Top (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="NovelasTV.fr" group-title="🇫🇷 France",Novelas TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
+#EXTINF:-1 tvg-id="PiwiPlus.fr" group-title="🇫🇷 France",Piwi+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlus.fr" group-title="🇫🇷 France",Planete+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" group-title="🇫🇷 France",Planete+ Aventure (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" group-title="🇫🇷 France",Planete+ Crime (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-id="RFMTV.fr" group-title="🇫🇷 France",RFM TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1 tvg-id="RMCSport1.fr" group-title="🇫🇷 France",RMC Sport 1 (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr" group-title="🇫🇷 France",TCM Cinema (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="TeletoonPlus.fr" group-title="🇫🇷 France",Teletoon+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1 tvg-id="TiJi.fr" group-title="🇫🇷 France",TiJi (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTINF:-1 tvg-id="TMC.fr" group-title="🇫🇷 France",TMC (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
+#EXTINF:-1 tvg-id="TV5Monde.fr" group-title="🇫🇷 France",TV5 Monde (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+#EXTINF:-1 tvg-id="W9.fr" group-title="🇫🇷 France",W9 (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 #EXTINF:-1 tvg-id="4Afghanistan.fr" group-title="🇫🇷 France",4 Afghanistan
 https://4afghls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Kurd.fr" group-title="🇫🇷 France",4 Kurd
@@ -7901,40 +7897,24 @@ https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8
 https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" group-title="🇺🇸 United States",Warner Channel Brazil (720p)
 https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="TLCArabia.us" group-title="🇺🇸 United States",TLC Arabia (1080p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" group-title="🇺🇸 United States",Food Network EMEA (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
-#EXTINF:-1 tvg-id="HGTVArabia.us" group-title="🇺🇸 United States",HGTV Arabia (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
 #EXTINF:-1 tvg-id="SmurfTV.us" group-title="🇺🇸 United States",Smurf TV (1080p)
 https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" group-title="🇺🇸 United States",TNT Novelas Brazil (720p)
 https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" group-title="🇺🇸 United States",TNT Series Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" group-title="🇺🇸 United States",Investigation Discovery Europe (720p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" group-title="🇺🇸 United States",EWTN Latin America (480p)
 https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" group-title="🇺🇸 United States",Animal Planet Latin America HD (1080p)
 http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" group-title="🇺🇸 United States",Cartoonito Latin America (1080p)
 http://200.50.155.180:8010/play/cartoonito/index.m3u8
-#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us" group-title="🇺🇸 United States",The Filipino Channel Middle East (720p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
-#EXTINF:-1 tvg-id="TCMMiddleEast.us" group-title="🇺🇸 United States",TCM Middle East (1080p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
-#EXTINF:-1 tvg-id="TCMMiddleEast.us" group-title="🇺🇸 United States",TCM Middle East (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us" group-title="🇺🇸 United States",DreamWorks Channel Latin America Brazil (720p)
 https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" group-title="🇺🇸 United States",History 2 Latin America Brazil (720p)
 https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
 #EXTINF:-1 tvg-id="LaRosadeGuadalupe.us" group-title="🇺🇸 United States",La Rosa de Guadalupe (576p) [Not 24/7]
 http://192.168.1.36:8080/canal.m3u8
-#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" group-title="🇺🇸 United States",Discovery Family Middle East (720p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" group-title="🇺🇸 United States",Sony Movies Latin America (720p)
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" group-title="🇺🇸 United States",Food Network Latin America Brazil (720p)
@@ -7953,16 +7933,12 @@ http://200.115.96.61:9090/play/a045/index.m3u8
 https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us" group-title="🇺🇸 United States",World Channel KOCE-TV
 https://world.lls.pbs.org/index_720p.m3u8
-#EXTINF:-1 tvg-id="CNNInternational.us" group-title="🇺🇸 United States",CNN International MENA (576p)
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.us" group-title="🇺🇸 United States",National Geographic Wild (1080p)
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.us" group-title="🇺🇸 United States",Discovery Science (1080p)
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 #EXTINF:-1 tvg-id="BBCAmerica.us" group-title="🇺🇸 United States",BBC America (1080p)
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.us" group-title="🇺🇸 United States",Nickelodeon (1080p)
-http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 #EXTINF:-1 tvg-id="ESPNDeportes.us" group-title="🇺🇸 United States",ESPN Deportes (1080p)
 http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 tvg-id="ACCNetwork.us" group-title="🇺🇸 United States",ACC Network (1080p)
@@ -7987,12 +7963,6 @@ http://23.237.104.27:8080/USA_FX/index.m3u8
 http://23.237.104.27:8080/USA_FXX/index.m3u8
 #EXTINF:-1 tvg-id="Starz.us" group-title="🇺🇸 United States",Starz (720p)
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
-#EXTINF:-1 tvg-id="TCM.us" group-title="🇺🇸 United States",TCM (720p)
-http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD (720p)
-http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us" group-title="🇺🇸 United States",Disney Channel (1080p)
-http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 #EXTINF:-1 tvg-id="HallmarkChannel.us" group-title="🇺🇸 United States",Hallmark Channel (1080p)
 http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="🇺🇸 United States",Cartoon Network (1080p)
@@ -8057,6 +8027,50 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 #EXTINF:-1 tvg-id="Freeform.us" group-title="🇺🇸 United States",Freeform (480p)
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us" group-title="🇺🇸 United States",E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" group-title="🇺🇸 United States",TNT Latin America Pacific (1080p)
+http://190.121.140.222:8081/TNT/index.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us" group-title="🇺🇸 United States",TCM Latin America (1080p)
+http://190.121.140.222:8081/TCM/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us" group-title="🇺🇸 United States",HTV (1080p)
+http://190.121.140.222:8081/HTV/index.m3u8
+#EXTINF:-1 tvg-id="PasionesLatinAmerica.us" group-title="🇺🇸 United States",Pasiones Latin America (1080p)
+http://190.121.140.222:8081/PASIONES/index.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" group-title="🇺🇸 United States",AXN Latin America Andes (1080p)
+http://190.121.140.222:8081/AXN/index.m3u8
+#EXTINF:-1 tvg-id="FanDuelTV.us" group-title="🇺🇸 United States",FanDuel TV (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.us" group-title="🇺🇸 United States",Nicktoons (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" group-title="🇺🇸 United States",CNN International MENA (1080p)
+http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" group-title="🇺🇸 United States",Discovery Family Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.us" group-title="🇺🇸 United States",Disney Channel (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" group-title="🇺🇸 United States",Food Network EMEA (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="HGTVArabia.us" group-title="🇺🇸 United States",HGTV Arabia (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" group-title="🇺🇸 United States",Investigation Discovery Europe (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-id="TCM.us" group-title="🇺🇸 United States",TCM (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us" group-title="🇺🇸 United States",TCM Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us" group-title="🇺🇸 United States",TCM Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us" group-title="🇺🇸 United States",The Filipino Channel Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
+#EXTINF:-1 tvg-id="TLCArabia.us" group-title="🇺🇸 United States",TLC Arabia (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us" group-title="🇺🇸 United States",Disney Junior (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+#EXTINF:-1 tvg-id="StarAction.us" group-title="🇺🇸 United States",Star Action (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)
@@ -12683,8 +12697,8 @@ http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
 http://168.228.44.241:9997/play/a073/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" group-title="📰 International News",CNN International North America (1080p)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
-#EXTINF:-1 tvg-id="CNNInternational.us" group-title="📰 International News",CNN International MENA (576p)
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" group-title="📰 International News",CNN International MENA (1080p)
+http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr" group-title="📰 International News",Euronews English (720p)
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="📰 International News",France 24 (720p)
