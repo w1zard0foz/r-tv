@@ -6,7 +6,6 @@
 <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNN_INTERNATIONAL" lang="en" xmltv_id="CNNInternational.us">CNN International</channel>
 <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FRANCE_24" lang="en" xmltv_id="France24.fr">France 24</channel>
 <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV5_MONDE_ASIA" lang="en" xmltv_id="TV5MondeAsia.fr">TV5 Monde Asia</channel>
-<channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_WION" lang="en" xmltv_id="WION.in">WION</channel>
 <channel site="aljazeera.com" site_id="aja#" lang="ar" xmltv_id="AlJazeera.qa">Al Jazeera Arabic</channel>
 <channel site="anteltv.com.uy" site_id="2s689" lang="es" xmltv_id="DW.de">DW (Español)</channel>
 <channel site="bein.com" site_id="entertainment#22" lang="ar" xmltv_id="BloombergTV.us">22</channel>
@@ -103,13 +102,11 @@
 <channel site="chaines-tv.orange.fr" site_id="1989" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_clubbingtv%2F20151026_092415%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="ClubbingTV.us">CLUBBING TV</channel>
 <channel site="chaines-tv.orange.fr" site_id="2037" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_CrimeDistrict%2F20160211_110558%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="CrimeDistrict.fr">CRIME DISTRICT</channel>
 <channel site="chaines-tv.orange.fr" site_id="2184" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_discovery_investigation%2F20240529_102919%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="DiscoveryChannel.fr">DISCOVERY INVESTIGATION</channel>
-<channel site="chaines-tv.orange.fr" site_id="1996" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_fashiontv%2F20220128_093134%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="FashionTVEurope.fr">FASHIONTV PARIS</channel>
 <channel site="chaines-tv.orange.fr" site_id="90406" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_food_network%2F20210608_154814%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="FoodNetwork.us">FOOD NETWORK</channel>
 <channel site="chaines-tv.orange.fr" site_id="110" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_kto%2F20240520_182952%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="KTO.fr">KTO</channel>
 <channel site="chaines-tv.orange.fr" site_id="90345" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_le_figaro_tv_idf%2F20250515_150605%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="LeFigaroTVIledeFrance.fr">LE FIGARO TV IDF</channel>
 <channel site="chaines-tv.orange.fr" site_id="90466" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_mediaset_italia%2F20210517_173924%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="MediasetItalia.it">MEDIASET ITALIA</channel>
 <channel site="chaines-tv.orange.fr" site_id="90351" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_mirabelletv%2F20250515_160617%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="MoselleTV.fr">MOSELLE TV</channel>
-<channel site="chaines-tv.orange.fr" site_id="1072" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_museum_channel%2F20210125_104742%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="MuseumTVFrench.fr">MUSEUM TV</channel>
 <channel site="chaines-tv.orange.fr" site_id="829" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_myzentv%2F20181115_170016%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="MyZenTV.fr">MY ZEN TV</channel>
 <channel site="chaines-tv.orange.fr" site_id="156" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_rai_uno%2F20241112_173708%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="Rai1.it">RAI 1</channel>
 <channel site="chaines-tv.orange.fr" site_id="154" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_rai_due%2F20241112_174635%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="Rai2.it">RAI 2</channel>
@@ -136,8 +133,6 @@
 <channel site="content.astro.com.my" site_id="465" lang="en" xmltv_id="MoonbugKids.uk">Moonbug</channel>
 <channel site="cubmu.com" site_id="234" lang="id" xmltv_id="CGTNDocumentary.cn">CGTN Documentary</channel>
 <channel site="cubmu.com" site_id="244" lang="id" xmltv_id="DaystarTV.us">DayStar</channel>
-<channel site="dens.tv" site_id="98" lang="id" xmltv_id="Motorvision.de">Motorvision+</channel>
-<channel site="dens.tv" site_id="92" lang="id" xmltv_id="MyCinemaEurope.ch">My Cinema Europe HD</channel>
 <channel site="dens.tv" site_id="143" lang="id" xmltv_id="QwestTV.fr">Qwest TV</channel>
 <channel site="digiturk.com.tr" site_id="436" lang="tr" xmltv_id="BabyTV.uk">BABY TV</channel>
 <channel site="directv.com.uy" site_id="204#STAR" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/204.png" xmltv_id="StarChannelLatinAmerica.us">STAR Channel</channel>
@@ -240,7 +235,6 @@
 <channel site="epg.iptvx.one" site_id="espn2-us" lang="ru" xmltv_id="ESPN2.us">ESPN2 [US]</channel>
 <channel site="epg.iptvx.one" site_id="espn-us" lang="ru" xmltv_id="ESPN.us">ESPN [US]</channel>
 <channel site="epg.iptvx.one" site_id="fox-business-us" lang="ru" xmltv_id="FoxBusinessNetwork.us">Fox Business [US]</channel>
-<channel site="epg.iptvx.one" site_id="fox-news-us" lang="ru" xmltv_id="FoxNewsChannel.us">Fox News</channel>
 <channel site="epg.iptvx.one" site_id="golf-cnl-us" lang="ru" xmltv_id="GolfChannel.us">Golf Channel [US]</channel>
 <channel site="epg.iptvx.one" site_id="h2" lang="ru" xmltv_id="VICETV.us">H2</channel>
 <channel site="epg.iptvx.one" site_id="iconcerts" lang="ru" xmltv_id="StingrayiConcerts.ca">Stingray iConcerts</channel>
@@ -252,6 +246,7 @@
 <channel site="epg.iptvx.one" site_id="nautical-channel" lang="ru" xmltv_id="NauticalChannel.it">Nautical Channel</channel>
 <channel site="epg.iptvx.one" site_id="nfl-network-us" lang="ru" xmltv_id="NFLNetwork.us">NFL Network [US]</channel>
 <channel site="epg.iptvx.one" site_id="nhl-network-us" lang="ru" xmltv_id="NHLNetwork.us">NHL Network [US]</channel>
+<channel site="epg.iptvx.one" site_id="nickelodeon-ru" lang="ru" xmltv_id="Nickelodeon.us">Nickelodeon</channel>
 <channel site="epg.iptvx.one" site_id="nicktoons" lang="ru" xmltv_id="Nicktoons.us">Nicktoons</channel>
 <channel site="epg.iptvx.one" site_id="now-rock" lang="ru" xmltv_id="NOWRock.uk">Now Rock</channel>
 <channel site="epg.iptvx.one" site_id="rai-sport" lang="ru" xmltv_id="RaiSport.it">RAI Sport</channel>
@@ -278,7 +273,6 @@
 <channel site="freeview.co.uk" site_id="64257#24448" lang="en" xmltv_id="GemsTV.uk">Gemporia</channel>
 <channel site="freeview.co.uk" site_id="64257#27840" lang="en" xmltv_id="HobbyMaker.uk">HobbyMaker</channel>
 <channel site="freeview.co.uk" site_id="64304#8257" lang="en" xmltv_id="ITV1.uk">ITV1</channel>
-<channel site="freeview.co.uk" site_id="64257#16200" lang="en" xmltv_id="KetchupTV.us">Ketchup TV</channel>
 <channel site="freeview.co.uk" site_id="64275#32839" lang="en" xmltv_id="LatestTV.uk">Latest TV</channel>
 <channel site="freeview.co.uk" site_id="64257#27968" lang="en" xmltv_id="PBSAmerica.uk">PBS America</channel>
 <channel site="freeview.co.uk" site_id="64257#16272" lang="en" xmltv_id="Pop.uk">POP</channel>
@@ -494,7 +488,6 @@
 <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-635847d0d3a668f1cafc1f9d" lang="en" xmltv_id="DontTellTheBride.uk">Don&apos;t Tell The Bride</channel>
 <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-67291bde7f55143b23b66c4f" lang="en" xmltv_id="DuckDynasty.us">Duck Dynasty</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6533de63bd43e1c8b1865152" lang="en" xmltv_id="EbonyTVbyLionsgate.us">Ebony TV by Lionsgate</channel>
-<channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-645e328e3ea1d2d705ef8ab2" lang="en" xmltv_id="EKeepingUp.us">E! Keeping Up</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-5f170d61b898490041b49360" lang="en" xmltv_id="ElectricNow.us">Electric Now</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6578bb741a12778a8550d158" lang="en" xmltv_id="EntertainmentTonight.us">Entertainment Tonight</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-64fb9149bb3e0baa5dcc0944" lang="en" xmltv_id="EstrellaGames.us">Estrella Games</channel>
@@ -624,7 +617,6 @@
 <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-61f04d2bb01a6e8df3f72902" lang="en" xmltv_id="SwerveSports.us">Swerve Combat</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-65cd52e626388de8e0b08273" lang="en" xmltv_id="Tastemade.us">Tastemade</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-62ab5aabbb869dd0df6a3487" lang="en" xmltv_id="TED.us">TED</channel>
-<channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-6478acb5c83f56da796f166f" lang="en" xmltv_id="TelemundoAlDia.us">Telemundo al Dia</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-6615522e50e81fa51eb0df61" lang="en" xmltv_id="Teletubbies.uk">Teletubbies</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-65944d40cbc51b25e5070a18" lang="en" xmltv_id="TennisChannel.us">Tennis Channel 2</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-5f123330eca6a20040b328e8" lang="en" xmltv_id="TGJunior.us">TG Junior</channel>
@@ -673,7 +665,6 @@
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-5f170f01b898490041b49dd1" lang="en" xmltv_id="YahooFinance.us">Yahoo Finance</channel>
 <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6617f52f0049fcb8e2b0d5b8" lang="en" xmltv_id="YuGiOh.us">Yu-Gi-Oh!</channel>
 <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-66ce3e009ac0b1441b19ca29" lang="en" xmltv_id="ZNation.us">Z Nation</channel>
-<channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-65cd316a40ab06259e8168a0" lang="es" xmltv_id="TastemadeenEspanol.us">Tastemade en Español</channel>
 <channel site="i.mjh.nz" site_id="Plex/fr#6430aa45fc3be5947780904e-68e03cb418c739b4d91a6a59" lang="fr" xmltv_id="AlerteaMalibu.us">Alerte à Malibu TV</channel>
 <channel site="i.mjh.nz" site_id="Plex/fr#6430aa45fc3be5947780904e-6490e44818a55242eea95993" lang="fr" xmltv_id="CineNanar.fr">Ciné Nanar</channel>
 <channel site="i.mjh.nz" site_id="Plex/fr#6430aa45fc3be5947780904e-65847f56d60830ce4d4f303c" lang="fr" xmltv_id="CineWestern.fr">Ciné Western</channel>
@@ -1162,7 +1153,6 @@
 <channel site="shahid.mbc.net" site_id="816771" lang="ar" xmltv_id="MBC3USA.us">MBC3</channel>
 <channel site="shahid.mbc.net" site_id="816781" lang="ar" xmltv_id="MBCDramaUSA.us">MBC Drama</channel>
 <channel site="shahid.mbc.net" site_id="816776" lang="ar" xmltv_id="MBCMasrUSA.us">MBC Masr</channel>
-<channel site="sky.com" site_id="DE#662" lang="de" xmltv_id="123tv.de">1-2-3.tv</channel>
 <channel site="sky.com" site_id="DE#764" lang="de" xmltv_id="AnixePlus.de">ANIXE+</channel>
 <channel site="sky.com" site_id="DE#5800" lang="de" xmltv_id="AugsburgTV.de">a.tv HD</channel>
 <channel site="sky.com" site_id="DE#630" lang="de" xmltv_id="BRFernsehen.de">BR Fernsehen Nord HD</channel>
@@ -1378,6 +1368,7 @@
 <channel site="tvpassport.com" site_id="hsn-2/13495" lang="en" xmltv_id="HSN2.us">HSN 2</channel>
 <channel site="tvpassport.com" site_id="laff--network-hd/20170" lang="en" xmltv_id="Laff.us">Laff - Network HD</channel>
 <channel site="tvpassport.com" site_id="ontario-legislature/417" lang="en" xmltv_id="LegislativeAssemblyofOntario.ca">Ontario Legislature</channel>
+<channel site="tvpassport.com" site_id="nba-tv-canada-tv-hd/3615" lang="en" xmltv_id="NBATVCanada.ca">NBA TV Canada TV HD</channel>
 <channel site="tvpassport.com" site_id="one-america-news-network/12614" lang="en" xmltv_id="OneAmericaNewsNetwork.us">One America News Network</channel>
 <channel site="tvpassport.com" site_id="pbs-kids-247/31867" lang="en" xmltv_id="PBSKids.us">PBS KIDS 24/7</channel>
 <channel site="tvpassport.com" site_id="positiv/4456" lang="en" xmltv_id="PositivTV.us">PosiTiV</channel>
@@ -1434,7 +1425,6 @@
 <channel site="tvtv.us" site_id="101260" lang="en" xmltv_id="QVC3.us">QVC3</channel>
 <channel site="tvtv.us" site_id="101364" lang="en" xmltv_id="PBSKidsEasternCentral.us">PBS Kids East (National Feed)</channel>
 <channel site="tvtv.us" site_id="108970" lang="en" xmltv_id="VSiN.us">VSiN</channel>
-<channel site="tvtv.us" site_id="110479" lang="en" xmltv_id="Docurama.us">Docurama</channel>
 <channel site="tvtv.us" site_id="111132" lang="en" xmltv_id="ShoutFactoryTV.us">Shout Factory TV</channel>
 <channel site="tvtv.us" site_id="113776" lang="en" xmltv_id="MarqueeSportsNetwork.us">Marquee Sports Network</channel>
 <channel site="tvtv.us" site_id="113781" lang="en" xmltv_id="MysteryScienceTheater3000.us">Mystery Science Theater 3000</channel>
