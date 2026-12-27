@@ -420,7 +420,6 @@
 <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-gem-sa" lang="en" xmltv_id="9Gem.au">9Gem</channel>
 <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-go-sa" lang="en" xmltv_id="9Go.au">9Go!</channel>
 <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-life-sa" lang="en" xmltv_id="9Life.au">9Life</channel>
-<channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-10bold-sa" lang="en" xmltv_id="10Bold.au">10 Drama</channel>
 <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-kids" lang="en" xmltv_id="ABCKids.au">ABC Kids</channel>
 <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-news" lang="en" xmltv_id="ABCNews.au">ABC NEWS</channel>
 <channel site="i.mjh.nz" site_id="au/Adelaide/epg#mjh-abc-tv-plus" lang="en" xmltv_id="ABCTVPlus.au">ABC Family</channel>
@@ -1105,7 +1104,6 @@
 <channel site="mytelly.co.uk" site_id="2256/qvc-beauty" lang="en" xmltv_id="QVCBeauty.uk">QVC Beauty</channel>
 <channel site="mytelly.co.uk" site_id="2257/qvc-extra" lang="en" xmltv_id="QVCExtra.uk">QVC Extra</channel>
 <channel site="mytelly.co.uk" site_id="2259/qvc-style" lang="en" xmltv_id="QVCStyle.uk">QVC Style</channel>
-<channel site="mytelly.co.uk" site_id="2394/sky-kids" lang="en" xmltv_id="SkyKids.uk">Sky Kids</channel>
 <channel site="neo.io" site_id="adria" lang="sl" xmltv_id="AdriaMusicTelevision.de">Adria</channel>
 <channel site="neo.io" site_id="ewtn" lang="de" xmltv_id="EWTN.de">EWTN</channel>
 <channel site="neo.io" site_id="folx" lang="sl" xmltv_id="FolxMusicTelevision.de">Folx</channel>

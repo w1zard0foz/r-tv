@@ -1,18 +1,10 @@
 #EXTM3U url-tvg="guide.xml"
-#EXTINF:-1 tvg-id="2GB.au" group-title="🇦🇺 Australia",2GB Sydney (1080p)
-https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
-#EXTINF:-1 tvg-id="3AW.au" group-title="🇦🇺 Australia",3AW Melbourne (1080p)
-https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
-#EXTINF:-1 tvg-id="6PR.au" group-title="🇦🇺 Australia",6PR Perth (1080p)
-https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 #EXTINF:-1 tvg-id="9Gem.au" group-title="🇦🇺 Australia",9Gem (720p) [Geo-blocked]
 https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8
 #EXTINF:-1 tvg-id="9Go.au" group-title="🇦🇺 Australia",9Go! (720p) [Geo-blocked]
 https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 #EXTINF:-1 tvg-id="9Life.au" group-title="🇦🇺 Australia",9Life (720p) [Geo-blocked]
 https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
-#EXTINF:-1 tvg-id="10Bold.au" group-title="🇦🇺 Australia",10 Bold Adelaide (1080p)
-https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 #EXTINF:-1 tvg-id="ABCEntertains.au" group-title="🇦🇺 Australia",ABC Entertains (720p)
 https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="ABCKids.au" group-title="🇦🇺 Australia",ABC Kids
@@ -75,11 +67,11 @@ https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8
 https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="News24.au" group-title="🇦🇺 Australia",News24 (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra1.au" group-title="🇦🇺 Australia",News24 Extra 1 (540p) [Not 24/7]
+#EXTINF:-1 tvg-id="News24OnlineLivestream1.au" group-title="🇦🇺 Australia",News24 Online Livestream 1 (540p) [Not 24/7]
 https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra2.au" group-title="🇦🇺 Australia",News24 Extra 2 (540p) [Not 24/7]
+#EXTINF:-1 tvg-id="News24OnlineLivestream2.au" group-title="🇦🇺 Australia",News24 Online Livestream 2 (540p) [Not 24/7]
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra3.au" group-title="🇦🇺 Australia",News24 Extra 3 (540p) [Not 24/7]
+#EXTINF:-1 tvg-id="News24OnlineLivestream3.au" group-title="🇦🇺 Australia",News24 Online Livestream 3 (540p) [Not 24/7]
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-id="News24Weather.au" group-title="🇦🇺 Australia",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
@@ -97,8 +89,6 @@ https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
 #EXTINF:-1 group-title="🇦🇺 Australia",Travel & Food TV (720p)
 https://nrpus.bozztv.com/36bay2/gusa-moviemagictv/index.m3u8
-#EXTINF:-1 tvg-id="TVSNBeauty.au" group-title="🇦🇺 Australia",TVSN Beauty (1080p)
-https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8
 #EXTINF:-1 group-title="🇦🇺 Australia",8 Out of 10 Cats (1080p) [Geo-blocked]
 https://amg00627-amg00627c37-samsung-au-4294.playouts.now.amagi.tv/playlist/amg00627-banijayfast-8outof10cats-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="🇦🇺 Australia",Action Hollywood Movies (1080p)
@@ -1587,6 +1577,8 @@ http://5.180.164.197:8080/ZDFNEO/index.m3u8
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de" group-title="🇩🇪 Germany",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="DasErste.de" group-title="🇩🇪 Germany",Das Erste HD (576p)
+https://s5.hopslan.com/ARD0/index.m3u8
 #EXTINF:-1 group-title="🇩🇪 Germany",21 Jump Street
 https://jmp2.uk/plu-686cffbf3ffa5e0c91cdcfb3.m3u8
 #EXTINF:-1 tvg-id="90210.de" group-title="🇩🇪 Germany",90210
@@ -3467,7 +3459,7 @@ https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b090371
 https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it" group-title="🇮🇹 Italy",Radio Taormina Sicilia (720p) [Not 24/7]
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
-#EXTINF:-1 group-title="🇮🇹 Italy",Radio Ticino Channel (1080p)
+#EXTINF:-1 tvg-id="RadioTicinoChannel.ch" group-title="🇮🇹 Italy",Radio Ticino Channel (1080p)
 https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="RadioTVSerieA.it" group-title="🇮🇹 Italy",Radio TV Serie A
 https://tinyurl.com/RadioTVSerieA
@@ -4655,8 +4647,6 @@ https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
 #EXTINF:-1 tvg-id="SimayeAzadi.uk" group-title="🇬🇧 United Kingdom",Simaye Azadi (1080p)
 https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8
-#EXTINF:-1 tvg-id="SkyKids.uk" group-title="🇬🇧 United Kingdom",Sky Kids (720p)
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" group-title="🇬🇧 United Kingdom",Space Live powered by sen (1080p)
 https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="StarBharat.uk" group-title="🇬🇧 United Kingdom",Star Bharat (576p)
@@ -4709,6 +4699,20 @@ http://195.189.60.253/118/index.m3u8
 https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk" group-title="🇬🇧 United Kingdom",BabyTV Turkiye (1080p)
 http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk" group-title="🇬🇧 United Kingdom",BBC Earth Romania (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
+#EXTINF:-1 tvg-id="AMCEurope.uk" group-title="🇬🇧 United Kingdom",AMC Europe Romania (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk" group-title="🇬🇧 United Kingdom",Cartoonito MENA Turkiye (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk" group-title="🇬🇧 United Kingdom",BabyTV (576p)
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk" group-title="🇬🇧 United Kingdom",GOD TV (1080p)
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
+#EXTINF:-1 tvg-id="KICCTV.uk" group-title="🇬🇧 United Kingdom",KICC TV (720p)
+https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
+#EXTINF:-1 tvg-id="KICCTV.uk" group-title="🇬🇧 United Kingdom",KICC TV (1080p)
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCArabic.uk" group-title="🇬🇧 United Kingdom",BBC Arabic (720p)
@@ -6693,8 +6697,6 @@ http://15.204.246.24:8080/HBOHD/index.m3u8
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" group-title="🇺🇸 United States",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" group-title="🇺🇸 United States",HBO Xtreme Latin America (1080p) [Geo-blocked]
-http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" group-title="🇺🇸 United States",HBO+ Latin America (720p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us" group-title="🇺🇸 United States",HCTV Educational Access Channel
@@ -7975,6 +7977,14 @@ https://yta.unitedteleports.tv/hls/YTA.m3u8
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="ZarinTV.us" group-title="🇺🇸 United States",Zarin TV (1080p)
 https://fl1002.bozztv.com/gf-zarintv/index.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" group-title="🇺🇸 United States",TNT Series Latin America Mexico (720p)
+https://streaming.onnethn.com/TNT_SERIES/index.m3u8
+#EXTINF:-1 tvg-id="UniMas.us" group-title="🇺🇸 United States",UniMas Central (720p)
+https://streaming.onnethn.com/UNIMAS/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" group-title="🇺🇸 United States",Comedy Central Latin America (720p)
+https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us" group-title="🇺🇸 United States",HBO 2 Latin America (720p)
+https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)
@@ -11959,19 +11969,19 @@ https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" group-title="🇺🇸 United States",CGTN Spanish
 https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
-#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn" group-title="🇺🇸 United States",Guangdong Satellite TV
+#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn" group-title="🇺🇸 United States",Guangdong Satellite TV [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 #EXTINF:-1 tvg-id="GuangdongTVAmerica.us" group-title="🇺🇸 United States",Guangdong TV America
 https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
-#EXTINF:-1 tvg-id="HakkaTV.tw" group-title="🇺🇸 United States",Hakka TV
+#EXTINF:-1 tvg-id="HakkaTV.tw" group-title="🇺🇸 United States",Hakka TV [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw" group-title="🇺🇸 United States",Taiwan Indigenous TV
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw" group-title="🇺🇸 United States",Taiwan Indigenous TV [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/titv.m3u8
-#EXTINF:-1 tvg-id="TTVNews.tw" group-title="🇺🇸 United States",TTV News
-https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="TTVNews.tw" group-title="🇺🇸 United States",TTV News [Not 24/7]
+https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-id="WCETVDigitalChannel318.us" group-title="🇺🇸 United States",WCETV Digital Channel 31.8
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
-#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="🇺🇸 United States",Yunnan Satellite TV
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="🇺🇸 United States",Yunnan Satellite TV [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8
 #EXTINF:-1 group-title="🇺🇸 United States",WFMZ Dorney Park Camera (720p)
 https://cdn.jaybirdtv.com/wfmz/5/live/master.m3u8
