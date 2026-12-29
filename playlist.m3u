@@ -489,6 +489,12 @@ http://rtmp.smartstream.video:1935/capco/tv29/playlist.m3u8
 https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 #EXTINF:-1 tvg-id="TVOKids.ca" group-title="🇨🇦 Canada",TVOKids (720p)
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca" group-title="🇨🇦 Canada",CBC Television CBOT-DT
+http://204.15.194.229:5004/auto/v5.1
+#EXTINF:-1 tvg-id="Citytv.ca" group-title="🇨🇦 Canada",Citytv
+http://204.15.194.229:5004/auto/v57.1
+#EXTINF:-1 tvg-id="IciRDI.ca" group-title="🇨🇦 Canada",Ici RDI
+http://204.15.194.229:5004/auto/v25.1
 #EXTINF:-1 tvg-id="48Hours.us" group-title="🇨🇦 Canada",48 Hours
 https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1 group-title="🇨🇦 Canada",All My Children
@@ -4511,6 +4517,22 @@ http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 #EXTINF:-1 tvg-id="TLC.uk" group-title="🇬🇧 United Kingdom",TLC (720p)
 http://94.130.33.171:8089/37/index.m3u8
+#EXTINF:-1 tvg-id="SkyMix.uk" group-title="🇬🇧 United Kingdom",Sky Mix (1080p)
+http://94.130.33.171:8089/43/index.m3u8
+#EXTINF:-1 tvg-id="AMCEurope.uk" group-title="🇬🇧 United Kingdom",AMC Europe (1080p)
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+#EXTINF:-1 tvg-id="Channel4.uk" group-title="🇬🇧 United Kingdom",Channel 4 (1080p)
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+#EXTINF:-1 tvg-id="Channel5.uk" group-title="🇬🇧 United Kingdom",Channel 5 (1080p)
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+#EXTINF:-1 tvg-id="E4.uk" group-title="🇬🇧 United Kingdom",E4 (1080p)
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 tvg-id="Really.uk" group-title="🇬🇧 United Kingdom",Really (576p)
+http://94.130.33.171:8089/55/index.m3u8
+#EXTINF:-1 tvg-id="MTV90s.uk" group-title="🇬🇧 United Kingdom",MTV 90s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=51022&token=272f0e4e5bdc25d13c300afb4b791b61&server=v2.catcast.tv
+#EXTINF:-1 tvg-id="MTV80s.uk" group-title="🇬🇧 United Kingdom",MTV 80s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=51021&token=23953fd58e1c148355affdc6dd368039&server=v2.catcast.tv
 #EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCArabic.uk" group-title="🇬🇧 United Kingdom",BBC Arabic (720p)
@@ -6893,8 +6915,6 @@ https://ntd02.akamaized.net/NTDA/index.m3u8
 https://ntd02.akamaized.net/NTD-UK/index.m3u8
 #EXTINF:-1 tvg-id="NTDTV.us" group-title="🇺🇸 United States",NTD TV West (720p)
 https://ntd02.akamaized.net/HD-LA/index.m3u8
-#EXTINF:-1 tvg-id="NTDTV.us" group-title="🇺🇸 United States",NTD TV West
-https://live.ntdtv.com/uwlive990/playlist.m3u8
 #EXTINF:-1 tvg-id="NYXT.us" group-title="🇺🇸 United States",NYXT (1080p)
 https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8
 #EXTINF:-1 tvg-id="OANPlus.us" group-title="🇺🇸 United States",OAN Plus (720p)
@@ -7565,7 +7585,7 @@ https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_ch
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us" group-title="🇺🇸 United States",World Channel (1080p)
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-id="WorldChannel.us" group-title="🇺🇸 United States",World Channel KOCE-TV
+#EXTINF:-1 tvg-id="WorldChannel.us" group-title="🇺🇸 United States",World Channel KOCE-TV (720p)
 https://world.lls.pbs.org/index_720p.m3u8
 #EXTINF:-1 tvg-id="WOXTV.us" group-title="🇺🇸 United States",WOX TV (1080p)
 https://www.woxtv.net/senal/woxtv.m3u8
@@ -7629,6 +7649,8 @@ http://212.5.144.156:8080/disney/index.m3u8
 http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD (1080p)
 http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.us" group-title="🇺🇸 United States",National Geographic (1080p)
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)
@@ -7795,7 +7817,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=119
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1085
 #EXTINF:-1 tvg-id="CineRomantico.us" group-title="🇺🇸 United States",Cine Romantico
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=656
-#EXTINF:-1 tvg-id="Combate.br" group-title="🇺🇸 United States",Combate Global
+#EXTINF:-1 tvg-id="Combate.br" group-title="🇺🇸 United States",Combate Global (1080p)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
 #EXTINF:-1 tvg-id="ElRey.us" group-title="🇺🇸 United States",El Rey
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544
@@ -8065,7 +8087,7 @@ https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live3/fnf_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FightNetwork.ca" group-title="🇺🇸 United States",Fight Network (720p)
 https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="FITE247.us" group-title="🇺🇸 United States",FITE 24/7 (720p)
+#EXTINF:-1 tvg-id="Fite.us" group-title="🇺🇸 United States",Fite (720p)
 https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="🇺🇸 United States",France 24 (720p)
 https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8
@@ -10429,7 +10451,7 @@ https://d2gwqf8gdwq1zs.cloudfront.net/scheduler/scheduleMaster/426.m3u8
 https://d2y0xw9ugf4if7.cloudfront.net/scheduler/scheduleMaster/417.m3u8
 #EXTINF:-1 tvg-id="FEVATV.ca" group-title="🇺🇸 United States",Feva TV (1080p)
 https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8
-#EXTINF:-1 tvg-id="FITE247.us" group-title="🇺🇸 United States",FITE 24/7 (1080p)
+#EXTINF:-1 tvg-id="Fite.us" group-title="🇺🇸 United States",Fite (1080p)
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 #EXTINF:-1 tvg-id="FUELTV.pt" group-title="🇺🇸 United States",Fuel TV (1080p)
 https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8
