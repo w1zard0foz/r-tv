@@ -89,6 +89,7 @@
 <channel site="chaines-tv.orange.fr" site_id="90550" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_cctvf%2F20241114_183854%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="CGTNFrench.cn">CGTN Français</channel>
 <channel site="chaines-tv.orange.fr" site_id="1989" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_clubbingtv%2F20151026_092415%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="ClubbingTV.us">CLUBBING TV</channel>
 <channel site="chaines-tv.orange.fr" site_id="2037" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_CrimeDistrict%2F20160211_110558%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="CrimeDistrict.fr">CRIME DISTRICT</channel>
+<channel site="chaines-tv.orange.fr" site_id="1190" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_eurochannel%2F20240527_095559%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="Eurochannel.uk">EUROCHANNEL</channel>
 <channel site="chaines-tv.orange.fr" site_id="90406" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_food_network%2F20210608_154814%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="FoodNetwork.us">FOOD NETWORK</channel>
 <channel site="chaines-tv.orange.fr" site_id="110" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_kto%2F20240520_182952%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="KTO.fr">KTO</channel>
 <channel site="chaines-tv.orange.fr" site_id="90345" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_le_figaro_tv_idf%2F20250515_150605%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="LeFigaroTVIledeFrance.fr">LE FIGARO TV IDF</channel>
@@ -203,6 +204,7 @@
 <channel site="entertainment.ie" site_id="channel-5" lang="en" xmltv_id="Channel5.uk">Channel 5</channel>
 <channel site="entertainment.ie" site_id="comedy-central" lang="en" xmltv_id="ComedyCentral.uk">Comedy Central</channel>
 <channel site="entertainment.ie" site_id="discovery-channel" lang="en" xmltv_id="DiscoveryChannel.uk">Discovery Channel</channel>
+<channel site="entertainment.ie" site_id="discovery-science" lang="en" xmltv_id="DiscoveryScienceEurope.uk">Discovery Science</channel>
 <channel site="entertainment.ie" site_id="dmax" lang="en" xmltv_id="DMAX.uk">DMAX</channel>
 <channel site="entertainment.ie" site_id="e4" lang="en" xmltv_id="E4.uk">E4</channel>
 <channel site="entertainment.ie" site_id="great-movies" lang="en" xmltv_id="GREATmovies.uk">Great! Movies</channel>
@@ -299,6 +301,7 @@
 <channel site="gatotv.com" site_id="discovery_kids_chile" lang="es" xmltv_id="DiscoveryKidsLatinAmerica.us">Canal Discovery Kids (Chile)</channel>
 <channel site="gatotv.com" site_id="discovery_science_latinoamerica" lang="es" xmltv_id="DiscoveryScienceLatinAmerica.us">Canal Discovery Science (Latinoamérica)</channel>
 <channel site="gatotv.com" site_id="discovery_theater_latinoamerica" lang="es" xmltv_id="DiscoveryTheaterLatinAmerica.us">Canal Discovery Theater (Latinoamérica)</channel>
+<channel site="gatotv.com" site_id="esne_tv" lang="es" xmltv_id="ESNETV.us">Canal ESNE TV</channel>
 <channel site="gatotv.com" site_id="espn_2_colombia" lang="es" xmltv_id="ESPN2LatinAmerica.us">Canal ESPN 2 (Colombia)</channel>
 <channel site="gatotv.com" site_id="espn_3_sur" lang="es" xmltv_id="ESPN3LatinAmerica.us">Canal ESPN 3 (Sur)</channel>
 <channel site="gatotv.com" site_id="espn_4_norte" lang="es" xmltv_id="ESPN4LatinAmerica.us">Canal ESPN 4 (Norte)</channel>
@@ -322,6 +325,8 @@
 <channel site="gatotv.com" site_id="tv5monde" lang="es" xmltv_id="TV5MondeLatinAmerica.fr">Canal TV5MONDE</channel>
 <channel site="gatotv.com" site_id="universal_cinema" lang="es" xmltv_id="UniversalCinema.us">Canal Universal Cinema</channel>
 <channel site="gatotv.com" site_id="universal_crime" lang="es" xmltv_id="UniversalCrime.us">Canal Universal Crime</channel>
+<channel site="gatotv.com" site_id="universal_premiere" lang="es" xmltv_id="UniversalPremiere.us">Canal Universal Premiere</channel>
+<channel site="gatotv.com" site_id="universal_reality" lang="es" xmltv_id="UniversalReality.us">Canal Universal Reality</channel>
 <channel site="gatotv.com" site_id="universal_tv_mexico" lang="es" xmltv_id="UniversalTVLatinAmerica.us">Canal Universal TV (México)</channel>
 <channel site="gatotv.com" site_id="univision_tlnovelas" lang="es" xmltv_id="UnivisionTlnovelas.us">Canal Univision TLNovelas</channel>
 <channel site="gatotv.com" site_id="warner_tv_panregional" lang="es" xmltv_id="WarnerChannel.us">Canal Warner TV (Panregional)</channel>
@@ -381,6 +386,8 @@
 <channel site="guidatv.sky.it" site_id="DTH#11712" lang="it" xmltv_id="Value24TV.it">VALUE 24 TV</channel>
 <channel site="guidatv.sky.it" site_id="DTH#11430" lang="it" xmltv_id="La7Cinema.it">LA7CINEMA</channel>
 <channel site="guidatv.sky.it" site_id="DTH#12131" lang="it" xmltv_id="DiscoveryTurbo.it">Discovery Turbo</channel>
+<channel site="horizon.tv" site_id="10049" lang="en" xmltv_id="AnimalPlanetEurope.uk">Animal Planet HD</channel>
+<channel site="horizon.tv" site_id="10077" lang="sk" xmltv_id="automotorundsportchannel.de">Auto Motor Sport</channel>
 <channel site="horizon.tv" site_id="10091" lang="cs" xmltv_id="CartoonNetworkCEE.uk">Cartoon Network HD</channel>
 <channel site="horizon.tv" site_id="10152" lang="sk" xmltv_id="EuronewsHungarian.fr">Euronews HU</channel>
 <channel site="horizon.tv" site_id="10164" lang="de" xmltv_id="WELT.de">WELT</channel>
@@ -983,7 +990,6 @@
 <channel site="i.mjh.nz" site_id="Roku/all#c490011275a8562b87366dbf80b62af2" lang="en" xmltv_id="Cinevault80s.us">CINEVAULT</channel>
 <channel site="i.mjh.nz" site_id="Roku/all#d93912b4b21158fd95af2ceb8979c586" lang="en" xmltv_id="DoveChannel.us">Dove</channel>
 <channel site="i.mjh.nz" site_id="Roku/all#eb1dbd690001553eacdf32d7b155b933" lang="en" xmltv_id="SparkTV.uk">SPARK TV</channel>
-<channel site="i.mjh.nz" site_id="Roku/all#f208a84047865b16820dd7110ec2e17f" lang="en" xmltv_id="Circle.us">Circle</channel>
 <channel site="i.mjh.nz" site_id="Roku/all#f230a0c3f7ba5804b42d88f5d3c20002" lang="en" xmltv_id="XploreTV.us">XPLORE</channel>
 <channel site="i.mjh.nz" site_id="Roku/all#f1584888a8625b1abf77aecb4690abe0" lang="en" xmltv_id="RevandRoll.us">Rev and Roll</channel>
 <channel site="i.mjh.nz" site_id="Roku/all#fb0f3c89533dc272a21e0488e2ca3fde" lang="en" xmltv_id="JewelryTV.us">Jewelry Television</channel>
@@ -1064,6 +1070,7 @@
 <channel site="mytelly.co.uk" site_id="2256/qvc-beauty" lang="en" xmltv_id="QVCBeauty.uk">QVC Beauty</channel>
 <channel site="mytelly.co.uk" site_id="2257/qvc-extra" lang="en" xmltv_id="QVCExtra.uk">QVC Extra</channel>
 <channel site="mytelly.co.uk" site_id="2259/qvc-style" lang="en" xmltv_id="QVCStyle.uk">QVC Style</channel>
+<channel site="mytelly.co.uk" site_id="2394/sky-kids" lang="en" xmltv_id="SkyKids.uk">Sky Kids</channel>
 <channel site="neo.io" site_id="adria" lang="sl" xmltv_id="AdriaMusicTelevision.de">Adria</channel>
 <channel site="neo.io" site_id="ewtn" lang="de" xmltv_id="EWTN.de">EWTN</channel>
 <channel site="neo.io" site_id="folx" lang="sl" xmltv_id="FolxMusicTelevision.de">Folx</channel>
@@ -1095,7 +1102,6 @@
 <channel site="plex.tv" site_id="677f008707d7949c690f3170" lang="de" xmltv_id="MoreThanSportsTV.de">More than Sports TV</channel>
 <channel site="plex.tv" site_id="693cb30a58076a970420f593" lang="de" xmltv_id="Nachrichten360.de">Nachrichten 360</channel>
 <channel site="plex.tv" site_id="6720013129bcfe7b69d4fef9" lang="it" xmltv_id="StorieCriminali.es">Storie Criminali</channel>
-<channel site="plex.tv" site_id="6577ab54f8a8e7d24bc86ed3" lang="en" xmltv_id="KNXVTV611.us">KNXV</channel>
 <channel site="pluto.tv" site_id="65b917d333ea860008598a05" lang="fi" xmltv_id="PlutoTVBudTerence.de">Pluto TV Bud &amp; Terence</channel>
 <channel site="programacion.tcc.com.uy" site_id="468" lang="es" xmltv_id="SonyMoviesLatinAmerica.us">Sony Movies</channel>
 <channel site="programtv.onet.pl" site_id="bibel-tv-266" lang="de" xmltv_id="BibelTV.de">Bibel TV</channel>
@@ -1130,6 +1136,7 @@
 <channel site="sky.com" site_id="DE#5501" lang="de" xmltv_id="HSEExtra.de">HSE Extra HD</channel>
 <channel site="sky.com" site_id="DE#77" lang="de" xmltv_id="HSETrend.de">HSE Trend SD</channel>
 <channel site="sky.com" site_id="DE#2616" lang="de" xmltv_id="Juwelo.de">Juwelo TV</channel>
+<channel site="sky.com" site_id="DE#2601" lang="de" xmltv_id="KTV.de">K-TV</channel>
 <channel site="sky.com" site_id="DE#651" lang="de" xmltv_id="MDRFernsehen.de">MDR Sachsen HD</channel>
 <channel site="sky.com" site_id="DE#632" lang="de" xmltv_id="NDRFernsehen.de">NDR FS HH HD</channel>
 <channel site="sky.com" site_id="DE#8680" lang="de" xmltv_id="NickComedyCentralPlus1.de">NICK / Comedy Central+1</channel>
@@ -1184,6 +1191,7 @@
 <channel site="skyperfectv.co.jp" site_id="basic_CS323" lang="ja" xmltv_id="MTV.jp">MTV</channel>
 <channel site="skyperfectv.co.jp" site_id="basic_CS161" lang="ja" xmltv_id="QVC.jp">ＱＶＣ（キューヴィーシー）</channel>
 <channel site="skyperfectv.co.jp" site_id="basic_CS055" lang="ja" xmltv_id="ShopChannel.jp">ショップチャンネル</channel>
+<channel site="startimestv.com" site_id="127" lang="en" xmltv_id="JimJamMEA.uk">JIMJAM</channel>
 <channel site="startimestv.com" site_id="381" lang="fr" xmltv_id="TV5MondeAfrica.fr">TV5 MONDE</channel>
 <channel site="superguidatv.it" site_id="lazio-style-channel/sky-sport/58" lang="it" xmltv_id="LazioStyleChannel.it">Lazio Style Channel</channel>
 <channel site="tataplay.com" site_id="1823" lang="en" xmltv_id="PrimeAsiaTV.ca">Prime Asia</channel>
@@ -1289,7 +1297,6 @@
 <channel site="tvguide.com" site_id="9233009788" lang="en" xmltv_id="DisneyJunior.us">Disney Junior</channel>
 <channel site="tvguide.com" site_id="9233009825" lang="en" xmltv_id="LifetimeMovies.us">LMN</channel>
 <channel site="tvguide.com" site_id="9233009876" lang="en" xmltv_id="NBC.us">NBC National</channel>
-<channel site="tvguide.com" site_id="9233011398" lang="en" xmltv_id="TheCW.us">CW Network National</channel>
 <channel site="tvguide.com" site_id="9233011488" lang="en" xmltv_id="Fuse.us">Fuse HD</channel>
 <channel site="tvguide.com" site_id="9233011931" lang="en" xmltv_id="CinemaxClassics.us">Cinemax Classics</channel>
 <channel site="tvguide.com" site_id="9233013810" lang="en" xmltv_id="ParamountNetwork.us">Paramount Network</channel>
@@ -1308,7 +1315,7 @@
 <channel site="tvpassport.com" site_id="three-angels-broadcasting-network/19066" lang="en" xmltv_id="3ABNEnglish.us">Three Angels Broadcasting Network</channel>
 <channel site="tvpassport.com" site_id="amp2/13283" lang="en" xmltv_id="AMP2.us">AMP2</channel>
 <channel site="tvpassport.com" site_id="charge/15228" lang="en" xmltv_id="Charge.us">CHARGE!</channel>
-<channel site="tvpassport.com" site_id="cp24-cablepulse-24/321" lang="en" xmltv_id="CP24.ca">CP24 (CablePulse 24)</channel>
+<channel site="tvpassport.com" site_id="enlace/3256" lang="en" xmltv_id="EnlaceTBN.us">Enlace</channel>
 <channel site="tvpassport.com" site_id="estv-hd/18805" lang="en" xmltv_id="ESTV.us">ES.TV HD</channel>
 <channel site="tvpassport.com" site_id="hope-channel/6827" lang="en" xmltv_id="HopeChannelNorthAmerica.us">Hope Channel</channel>
 <channel site="tvpassport.com" site_id="hsn-2/13495" lang="en" xmltv_id="HSN2.us">HSN 2</channel>
@@ -1319,7 +1326,6 @@
 <channel site="tvpassport.com" site_id="positiv/4456" lang="en" xmltv_id="PositivTV.us">PosiTiV</channel>
 <channel site="tvpassport.com" site_id="tbn--trinity-broadcasting-network--east/1119" lang="en" xmltv_id="TBN.us">TBN - Trinity Broadcasting Network - East</channel>
 <channel site="tvpassport.com" site_id="the-nest/14118" lang="en" xmltv_id="TheNest.us">The Nest</channel>
-<channel site="tvpassport.com" site_id="abc-wfts-tampa-bay-fl-hd/5719" lang="en" xmltv_id="WFTSTV321.us">ABC (WFTS) Tampa Bay, FL HD</channel>
 <channel site="tvpassport.com" site_id="pbs-world/10214" lang="en" xmltv_id="WorldChannel.us">PBS World</channel>
 <channel site="tvpassport.com" site_id="abc-wplg-miami-fl-hd/5722" lang="en" xmltv_id="WPLG101.us">ABC (WPLG) Miami, FL HD</channel>
 <channel site="tvpassport.com" site_id="yes-network/1953" lang="en" xmltv_id="YesNetwork.us">YES Network</channel>
