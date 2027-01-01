@@ -32,9 +32,7 @@
 <channel site="canalplus.com" site_id="#612" lang="fr" xmltv_id="Automotolachaine.fr">AUTOMOTO LA CHAINE</channel>
 <channel site="canalplus.com" site_id="#645" lang="fr" xmltv_id="BFMBusiness.fr">BFM BUSINESS</channel>
 <channel site="canalplus.com" site_id="#633" lang="fr" xmltv_id="BFMTV.fr">BFM TV</channel>
-<channel site="canalplus.com" site_id="#525" lang="fr" xmltv_id="CanalJ.fr">CANAL J</channel>
 <channel site="canalplus.com" site_id="#681" lang="fr" xmltv_id="ChassePeche.fr">CHASSE ET PECHE</channel>
-<channel site="canalplus.com" site_id="#531" lang="fr" xmltv_id="CinePlusClassic.fr">CINE+ CLASSIC</channel>
 <channel site="canalplus.com" site_id="#64" lang="fr" xmltv_id="CNBCEurope.uk">CNBC</channel>
 <channel site="canalplus.com" site_id="#480" lang="fr" xmltv_id="CNews.fr">CNEWS</channel>
 <channel site="canalplus.com" site_id="#806" lang="fr" xmltv_id="ComedyCentral.fr">COMEDY CENTRAL</channel>
@@ -110,8 +108,6 @@
 <channel site="chaines-tv.orange.fr" site_id="90350" lang="fr" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_vosgestv%2F20250515_155309%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="VosgesTV.fr">VOSGES TV</channel>
 <channel site="chaines-tv.orange.fr" site_id="1129" lang="it" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_rai_news_24%2F20241112_171532%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="RaiNews24.it">RAI NEWS 24</channel>
 <channel site="chaines-tv.orange.fr" site_id="90459" lang="it" logo="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_tgcom24%2F20250227_160923%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC" xmltv_id="TGCom24.it">TGCOM24</channel>
-<channel site="content.astro.com.my" site_id="144" lang="en" xmltv_id="HistoryAsia.us">History HD</channel>
-<channel site="content.astro.com.my" site_id="198" lang="en" xmltv_id="HGTVAsia.us">HGTV HD</channel>
 <channel site="content.astro.com.my" site_id="426" lang="en" xmltv_id="CGTN.cn">CGTN HD</channel>
 <channel site="content.astro.com.my" site_id="428" lang="en" xmltv_id="NHKWorldPremium.jp">NHK World Premium</channel>
 <channel site="content.astro.com.my" site_id="452" lang="en" xmltv_id="BBCEarth.uk">BBC Earth</channel>
@@ -122,6 +118,7 @@
 <channel site="cubmu.com" site_id="244" lang="id" xmltv_id="DaystarTV.us">DayStar</channel>
 <channel site="dens.tv" site_id="143" lang="id" xmltv_id="QwestTV.fr">Qwest TV</channel>
 <channel site="digiturk.com.tr" site_id="436" lang="tr" xmltv_id="BabyTV.uk">BABY TV</channel>
+<channel site="digiturk.com.tr" site_id="529" lang="tr" xmltv_id="DaVinci.de">Da Vinci</channel>
 <channel site="directv.com.uy" site_id="204#STAR" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/204.png" xmltv_id="StarChannelLatinAmerica.us">STAR Channel</channel>
 <channel site="directv.com.uy" site_id="215#CMDY" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/215.png" xmltv_id="ComedyCentralLatinAmerica.us">Comedy Central</channel>
 <channel site="directv.com.uy" site_id="217#FX" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/217.png" xmltv_id="FXLatinAmerica.us">FX</channel>
@@ -1089,6 +1086,8 @@
 <channel site="ontvtonight.com" site_id="us#69043286/bounce-tv" lang="en" xmltv_id="Bounce.us">Bounce TV</channel>
 <channel site="ontvtonight.com" site_id="us#1922365932/comet-tv" lang="en" xmltv_id="Comet.us">Comet TV</channel>
 <channel site="ontvtonight.com" site_id="us#69026524/espnu" lang="en" xmltv_id="ESPNU.us">ESPNU</channel>
+<channel site="ontvtonight.com" site_id="us#69022151/hbo-hdtv-east" lang="en" xmltv_id="HBO.us">HBO HDTV (East)</channel>
+<channel site="ontvtonight.com" site_id="us#69032259/showtime-extreme-hdtv-east" lang="en" xmltv_id="ShowtimeExtreme.us">Showtime Extreme HDTV (East)</channel>
 <channel site="ontvtonight.com" site_id="us#69049896/showtime-familyzone-east" lang="en" xmltv_id="ShowtimeFamilyZone.us">Showtime FamilyZone (East)</channel>
 <channel site="ontvtonight.com" site_id="us#69023900/starz-hd-east" lang="en" xmltv_id="Starz.us">STARZ HD (East)</channel>
 <channel site="ontvtonight.com" site_id="us#69023898/starz-comedy-east" lang="en" xmltv_id="StarzComedy.us">Starz Comedy (East)</channel>
@@ -1186,9 +1185,7 @@
 <channel site="sky.com" site_id="IT#5275" lang="it" xmltv_id="TheWordNetwork.us">The Word Network</channel>
 <channel site="sky.com" site_id="IT#984" lang="it" xmltv_id="TVAVicenza.it">TVA Vicenza</channel>
 <channel site="sky.com" site_id="IT#823" lang="it" xmltv_id="UniNettunoUniversityTV.it">Uninettuno</channel>
-<channel site="skyperfectv.co.jp" site_id="basic_CS354" lang="ja" xmltv_id="CNNj.jp">CNNj（国際ニュースCNN24時間チャンネル）</channel>
 <channel site="skyperfectv.co.jp" site_id="basic_BS256" lang="ja" xmltv_id="DisneyChannel.jp">ディズニー･チャンネル</channel>
-<channel site="skyperfectv.co.jp" site_id="basic_CS323" lang="ja" xmltv_id="MTV.jp">MTV</channel>
 <channel site="skyperfectv.co.jp" site_id="basic_CS161" lang="ja" xmltv_id="QVC.jp">ＱＶＣ（キューヴィーシー）</channel>
 <channel site="skyperfectv.co.jp" site_id="basic_CS055" lang="ja" xmltv_id="ShopChannel.jp">ショップチャンネル</channel>
 <channel site="startimestv.com" site_id="127" lang="en" xmltv_id="JimJamMEA.uk">JIMJAM</channel>
@@ -1304,6 +1301,8 @@
 <channel site="tvguide.com" site_id="9233015766" lang="en" xmltv_id="CinemaxHits.us">Cinemax Hits</channel>
 <channel site="tvguide.com" site_id="9233015768" lang="en" xmltv_id="AmericanHeroesChannel.us">American Heroes</channel>
 <channel site="tvguide.com" site_id="9233015844" lang="en" xmltv_id="Boomerang.us">Boomerang</channel>
+<channel site="tvguide.myjcom.jp" site_id="3_101_4" lang="ja" xmltv_id="NHKBS.jp">ＮＨＫ　ＢＳ</channel>
+<channel site="tvguide.myjcom.jp" site_id="3_181_4" lang="ja" xmltv_id="BSFuji.jp">ＢＳフジ・181</channel>
 <channel site="tvguide.myjcom.jp" site_id="120_104_65406" lang="ja" xmltv_id="TV5MondePacific.fr">ＴＶ５ＭＯＮＤＥ</channel>
 <channel site="tvguide.myjcom.jp" site_id="120_192_65406" lang="ja" xmltv_id="GSTV.jp">ジュエリー☆GSTV</channel>
 <channel site="tvhebdo.com" site_id="bnnb/BNNB" lang="fr" xmltv_id="BNNBloomberg.ca">BNN Bloomberg</channel>
