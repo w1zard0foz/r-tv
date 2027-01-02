@@ -431,8 +431,6 @@ http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/inde
 http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PardesiTV.ca" group-title="🇨🇦 Canada",Pardesi TV (720p) [Not 24/7]
 http://stream.pardesitv.online/pardesi/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" group-title="🇨🇦 Canada",Planete+ Canada
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca" group-title="🇨🇦 Canada",Prime Asia TV (1080p)
 http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca" group-title="🇨🇦 Canada",Prime Asia TV (1080p)
@@ -491,6 +489,8 @@ http://204.15.194.229:5004/auto/v5.1
 http://204.15.194.229:5004/auto/v57.1
 #EXTINF:-1 tvg-id="IciRDI.ca" group-title="🇨🇦 Canada",Ici RDI
 http://204.15.194.229:5004/auto/v25.1
+#EXTINF:-1 tvg-id="LoveNature.ca" group-title="🇨🇦 Canada",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
 #EXTINF:-1 tvg-id="48Hours.us" group-title="🇨🇦 Canada",48 Hours
 https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1 group-title="🇨🇦 Canada",All My Children
@@ -1101,8 +1101,6 @@ https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
 #EXTINF:-1 tvg-id="AnixeHDSerie.de" group-title="🇩🇪 Germany",Anixe HD Serie (360p)
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
-#EXTINF:-1 tvg-id="ARDalpha.de" group-title="🇩🇪 Germany",ARD-alpha (720p)
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de" group-title="🇩🇪 Germany",ARD-alpha (720p) [Not 24/7]
 https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-id="AristoTV.de" group-title="🇩🇪 Germany",Aristo TV (360p)
@@ -1477,8 +1475,6 @@ https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" group-title="🇩🇪 Germany",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-#EXTINF:-1 tvg-id="tagesschau24.de" group-title="🇩🇪 Germany",Tagesschau 24 (720p)
-https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="teltOwkanal.de" group-title="🇩🇪 Germany",teltOwkanal (1080p)
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
 #EXTINF:-1 tvg-id="TerraMaterWILD.de" group-title="🇩🇪 Germany",Terra Mater WILD (1080p)
@@ -2411,8 +2407,6 @@ https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 https://static.lefigaro.fr/secom/tnt.m3u8
 #EXTINF:-1 tvg-id="LittoralFMTV.fr" group-title="🇫🇷 France",Littoral FM (720p)
 https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="M6International.fr" group-title="🇫🇷 France",M6 International
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="M6Music.fr" group-title="🇫🇷 France",M6 Music (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M6Music.fr" group-title="🇫🇷 France",M6 Music
@@ -2609,9 +2603,9 @@ https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="W9.fr" group-title="🇫🇷 France",W9 (720p)
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8
-#EXTINF:-1 tvg-id="zenith.fr" group-title="🇫🇷 France",zenith (1080p)
+#EXTINF:-1 tvg-id="Zenith.fr" group-title="🇫🇷 France",Zenith (1080p)
 https://live.azenagroup.com/zenith/index.ll.m3u8
-#EXTINF:-1 tvg-id="zenith.fr" group-title="🇫🇷 France",zenith (1080p)
+#EXTINF:-1 tvg-id="Zenith.fr" group-title="🇫🇷 France",Zenith (1080p)
 https://live.azenagroup.com/zenith/index.m3u8
 #EXTINF:-1 tvg-id="ZikaTV.fr" group-title="🇫🇷 France",ZikaTV (720p)
 https://tv.zikamansle.fr/flux-direct/live.m3u8
@@ -3281,8 +3275,6 @@ https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playl
 http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="MinformoTV.it" group-title="🇮🇹 Italy",Minformo TV (720p)
 https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV.it" group-title="🇮🇹 Italy",MTV
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="NauticalChannel.it" group-title="🇮🇹 Italy",Nautical Channel (576p)
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it" group-title="🇮🇹 Italy",Nautical Channel (576p)
@@ -3705,6 +3697,10 @@ http://wms.shared.streamshow.it:1935/visualradio/visualradio/live.m3u8
 https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai1.it" group-title="🇮🇹 Italy",Rai 1 HD (1080p) [Geo-blocked]
 http://stream.smashmalta.com:25461/smash/public/50
+#EXTINF:-1 tvg-id="RaiStoria.it" group-title="🇮🇹 Italy",Rai Storia (540p)
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rai_storia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Italiana.it" group-title="🇮🇹 Italy",Italiana (540p)
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rai_scuola/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="16AnnieIncinta.de" group-title="🇮🇹 Italy",16 Anni e Incinta
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
 #EXTINF:-1 group-title="🇮🇹 Italy",Affare Fatto
@@ -4253,8 +4249,6 @@ http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk" group-title="🇬🇧 United Kingdom",Discovery Channel (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" group-title="🇬🇧 United Kingdom",Disney Channel EMEA (576p)
-http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.uk" group-title="🇬🇧 United Kingdom",DMAX (576p)
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 #EXTINF:-1 tvg-id="ENTChannel.uk" group-title="🇬🇧 United Kingdom",ENT Channel (720p)
@@ -4489,10 +4483,6 @@ http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
 http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-id="UEden.uk" group-title="🇬🇧 United Kingdom",U&Eden (1080p)
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
-#EXTINF:-1 tvg-id="TLC.uk" group-title="🇬🇧 United Kingdom",TLC (720p)
-http://94.130.33.171:8089/37/index.m3u8
-#EXTINF:-1 tvg-id="SkyMix.uk" group-title="🇬🇧 United Kingdom",Sky Mix (1080p)
-http://94.130.33.171:8089/43/index.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk" group-title="🇬🇧 United Kingdom",AMC Europe (1080p)
 http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
 #EXTINF:-1 tvg-id="Channel4.uk" group-title="🇬🇧 United Kingdom",Channel 4 (1080p)
@@ -4501,8 +4491,6 @@ http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:-1 tvg-id="E4.uk" group-title="🇬🇧 United Kingdom",E4 (1080p)
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
-#EXTINF:-1 tvg-id="Really.uk" group-title="🇬🇧 United Kingdom",Really (576p)
-http://94.130.33.171:8089/55/index.m3u8
 #EXTINF:-1 tvg-id="BBCOne.uk" group-title="🇬🇧 United Kingdom",BBC One (1080p)
 http://94.130.33.171:8089/1/index.m3u8
 #EXTINF:-1 tvg-id="BBCTwo.uk" group-title="🇬🇧 United Kingdom",BBC Two HD (1080p)
@@ -4535,44 +4523,22 @@ https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_afri
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-id="MTA8America.uk" group-title="🇬🇧 United Kingdom",MTA8 America (1080p)
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8
-#EXTINF:-1 tvg-id="SkyArts.uk" group-title="🇬🇧 United Kingdom",Sky Arts (1080p)
-http://94.130.33.171:8089/20/index.m3u8
 #EXTINF:-1 tvg-id="ITV2.uk" group-title="🇬🇧 United Kingdom",ITV2 (1080p)
 http://94.130.33.171:8089/23/index.m3u8
 #EXTINF:-1 tvg-id="ITV3.uk" group-title="🇬🇧 United Kingdom",ITV3 (1080p)
 http://94.130.33.171:8089/24/index.m3u8
-#EXTINF:-1 tvg-id="ITV4.uk" group-title="🇬🇧 United Kingdom",ITV4 (1080p)
-http://94.130.33.171:8089/25/index.m3u8
 #EXTINF:-1 tvg-id="E4.uk" group-title="🇬🇧 United Kingdom",E4 (1080p)
 http://94.130.33.171:8089/27/index.m3u8
-#EXTINF:-1 tvg-id="More4.uk" group-title="🇬🇧 United Kingdom",More4 (1080p)
-http://94.130.33.171:8089/28/index.m3u8
 #EXTINF:-1 tvg-id="4seven.uk" group-title="🇬🇧 United Kingdom",4seven (1080p)
 http://94.130.33.171:8089/29/index.m3u8
-#EXTINF:-1 tvg-id="UW.uk" group-title="🇬🇧 United Kingdom",U&W (1080p)
-http://94.130.33.171:8089/30/index.m3u8
-#EXTINF:-1 tvg-id="5STAR.uk" group-title="🇬🇧 United Kingdom",5STAR (1080p)
-http://94.130.33.171:8089/31/index.m3u8
-#EXTINF:-1 tvg-id="5USA.uk" group-title="🇬🇧 United Kingdom",5USA (1080p)
-http://94.130.33.171:8089/32/index.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk" group-title="🇬🇧 United Kingdom",BBC Four (1080p)
 http://94.130.33.171:8089/34/index.m3u8
-#EXTINF:-1 tvg-id="UYesterday.uk" group-title="🇬🇧 United Kingdom",U&Yesterday (1080p)
-http://94.130.33.171:8089/44/index.m3u8
 #EXTINF:-1 tvg-id="UEden.uk" group-title="🇬🇧 United Kingdom",U&Eden (1080p)
 http://94.130.33.171:8089/45/index.m3u8
 #EXTINF:-1 tvg-id="UW.uk" group-title="🇬🇧 United Kingdom",U&W (1080p)
 http://94.130.33.171:8089/46/index.m3u8
-#EXTINF:-1 tvg-id="TrueCrime.uk" group-title="🇬🇧 United Kingdom",True Crime (1080p)
-http://94.130.33.171:8089/49/index.m3u8
-#EXTINF:-1 tvg-id="5Action.uk" group-title="🇬🇧 United Kingdom",5Action (1080p)
-http://94.130.33.171:8089/54/index.m3u8
 #EXTINF:-1 tvg-id="Challenge.uk" group-title="🇬🇧 United Kingdom",Challenge (1080p)
 http://94.130.33.171:8089/56/index.m3u8
-#EXTINF:-1 tvg-id="GREATtv.uk" group-title="🇬🇧 United Kingdom",GREAT! tv (1080p)
-http://94.130.33.171:8089/60/index.m3u8
-#EXTINF:-1 tvg-id="UDrama.uk" group-title="🇬🇧 United Kingdom",U&Drama (1080p)
-http://94.130.33.171:8089/61/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.uk" group-title="🇬🇧 United Kingdom",DMAX (1080p)
 http://94.130.33.171:8089/72/index.m3u8
 #EXTINF:-1 tvg-id="BBCOne.uk" group-title="🇬🇧 United Kingdom",BBC One (1080p)
@@ -4583,12 +4549,8 @@ http://94.130.33.171:8089/98/index.m3u8
 http://94.130.33.171:8089/99/index.m3u8
 #EXTINF:-1 tvg-id="KMTV.uk" group-title="🇬🇧 United Kingdom",KMTV (720p)
 https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8
-#EXTINF:-1 tvg-id="5Drama.uk" group-title="🇬🇧 United Kingdom",5Drama (1080p)
-http://94.130.33.171:8089/33/index.m3u8
 #EXTINF:-1 tvg-id="IslamChannel.uk" group-title="🇬🇧 United Kingdom",Islam Channel (576p)
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsMainEvent.uk" group-title="🇬🇧 United Kingdom",Sky Sports Main Event (1080p)
-http://94.130.33.171:8089/115/index.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk" group-title="🇬🇧 United Kingdom",GB News (1080p)
 http://94.130.33.171:8089/178/index.m3u8
 #EXTINF:-1 tvg-id="CNBCUK.uk" group-title="🇬🇧 United Kingdom",CNBC UK (1080p)
@@ -4599,20 +4561,66 @@ https://tinyurl.com/EDGSASIA
 http://45.130.161.15:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="JimJamMEA.uk" group-title="🇬🇧 United Kingdom",JimJam MEA
 http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
-#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" group-title="🇬🇧 United Kingdom",Viasat Epic Drama Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
-#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk" group-title="🇬🇧 United Kingdom",Animal Planet Europe Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
-#EXTINF:-1 tvg-id="BBCEarth.uk" group-title="🇬🇧 United Kingdom",BBC Earth Romania HD (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
-#EXTINF:-1 tvg-id="BBCFirst.uk" group-title="🇬🇧 United Kingdom",BBC First Romania (1080i)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
-#EXTINF:-1 tvg-id="SkyKids.uk" group-title="🇬🇧 United Kingdom",Sky Kids (720p)
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScienceEurope.uk" group-title="🇬🇧 United Kingdom",Discovery Science Europe UK (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk" group-title="🇬🇧 United Kingdom",BBC Earth Turkiye
 https://one.st23.lol/hls/bbc/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports1.uk" group-title="🇬🇧 United Kingdom",TNT Sports 1
+http://57.128.184.116:80/stream/729/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsGolf.uk" group-title="🇬🇧 United Kingdom",Sky Sports Golf
+http://15.204.22.117:80/stream/839/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports2.uk" group-title="🇬🇧 United Kingdom",TNT Sports 2
+http://57.128.184.116/stream/730/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports3.uk" group-title="🇬🇧 United Kingdom",TNT Sports 3
+http://57.128.184.116/stream/731/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports4.uk" group-title="🇬🇧 United Kingdom",TNT Sports 4
+http://57.128.184.116/stream/732/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" group-title="🇬🇧 United Kingdom",Sky Sports Cricket
+http://15.204.22.117/stream/838/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsFootball.uk" group-title="🇬🇧 United Kingdom",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsRacing.uk" group-title="🇬🇧 United Kingdom",Sky Sports Racing
+http://15.204.22.117/stream/845/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNFL.uk" group-title="🇬🇧 United Kingdom",Sky Sports NFL
+http://15.204.22.117/stream/843/index.m3u8
+#EXTINF:-1 tvg-id="TLC.uk" group-title="🇬🇧 United Kingdom",TLC (720p)
+http://85.237.89.70:9590/uk-s/TLC/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.uk" group-title="🇬🇧 United Kingdom",Food Network (576p)
+http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
+#EXTINF:-1 tvg-id="SkyHistory.uk" group-title="🇬🇧 United Kingdom",Sky History (720p)
+http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8
+#EXTINF:-1 tvg-id="QuestRed.uk" group-title="🇬🇧 United Kingdom",Quest Red (576p)
+http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8
+#EXTINF:-1 tvg-id="UAlibi.uk" group-title="🇬🇧 United Kingdom",U&Alibi (1080p)
+http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
+#EXTINF:-1 tvg-id="UGold.uk" group-title="🇬🇧 United Kingdom",U&Gold (576p)
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
+#EXTINF:-1 tvg-id="ITVQuiz.uk" group-title="🇬🇧 United Kingdom",ITV Quiz (720p)
+http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
+#EXTINF:-1 tvg-id="BBCOne.uk" group-title="🇬🇧 United Kingdom",BBC One (720p)
+http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
+#EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p)
+http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8
+#EXTINF:-1 tvg-id="S4C.uk" group-title="🇬🇧 United Kingdom",S4C HD (1080p)
+http://85.237.89.70:9590/uk-s/S4C/index.m3u8
+#EXTINF:-1 tvg-id="Film4.uk" group-title="🇬🇧 United Kingdom",Film4 HD (720p)
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
+#EXTINF:-1 tvg-id="More4.uk" group-title="🇬🇧 United Kingdom",More4 HD (576p)
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
+#EXTINF:-1 tvg-id="SkySciFi.uk" group-title="🇬🇧 United Kingdom",Sky Sci-Fi (1080p)
+http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" group-title="🇬🇧 United Kingdom",BBC News (576p)
+http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.uk" group-title="🇬🇧 United Kingdom",National Geographic Wild HD (720p)
+http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
+#EXTINF:-1 tvg-id="SkyNature.uk" group-title="🇬🇧 United Kingdom",Sky Nature (1080p)
+http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsPlus.uk" group-title="🇬🇧 United Kingdom",Sky Sports+
+http://15.204.22.117/stream/1531/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsF1.uk" group-title="🇬🇧 United Kingdom",Sky Sports F1
+http://15.204.22.117/stream/840/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNews.uk" group-title="🇬🇧 United Kingdom",Sky Sports News
+http://15.204.22.117/stream/1530/index.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk" group-title="🇬🇧 United Kingdom",BBC Alba (1080p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCArabic.uk" group-title="🇬🇧 United Kingdom",BBC Arabic (720p)
@@ -5711,8 +5719,6 @@ http://190.93.224.42/AYE/index.m3u8
 http://79.127.238.228:14551
 #EXTINF:-1 tvg-id="AELatinAmerica.us" group-title="🇺🇸 United States",A&E Latin America Brazil (720p)
 http://170.83.16.50/AeE/index.m3u8
-#EXTINF:-1 tvg-id="ABC.us" group-title="🇺🇸 United States",ABC (720p) [Not 24/7]
-http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-id="ABHPTV.us" group-title="🇺🇸 United States",ABHP TV (480p)
 https://vietprocast.app/hls/abhp/index.m3u8
 #EXTINF:-1 tvg-id="ABNAfghanistan.us" group-title="🇺🇸 United States",ABN Afghanistan (540p)
@@ -6717,8 +6723,6 @@ https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.
 https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8
 #EXTINF:-1 tvg-id="SmartLifeStyleTV.us" group-title="🇺🇸 United States",Lighting Lives Blessing Nations Smart Life Style TV (LLBN) (720p)
 https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
-#EXTINF:-1 tvg-id="LLBNTVArabic.us" group-title="🇺🇸 United States",Lighting Lives Blessing Nations TV Arabic (LLBN) (480p)
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
 #EXTINF:-1 tvg-id="LLBNTVChinese.us" group-title="🇺🇸 United States",Lighting Lives Blessing Nations TV Chinese (LLBN) (480p)
 https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
 #EXTINF:-1 tvg-id="LLBNTVKorean.us" group-title="🇺🇸 United States",Lighting Lives Blessing Nations TV Korean (LLBN) (480p)
@@ -7613,10 +7617,6 @@ https://cdn.whiplash.cc/whiplash-2/index.m3u8
 https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
 #EXTINF:-1 tvg-id="WillametteFallsMediaCenter.us" group-title="🇺🇸 United States",Willamette Falls Media Center (1080p)
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
-#EXTINF:-1 tvg-id="Willow.us" group-title="🇺🇸 United States",Willow (720p)
-https://tvsen5.aynaott.com/willowhd/index.m3u8
-#EXTINF:-1 tvg-id="Willow.us" group-title="🇺🇸 United States",Willow (720p) [Geo-blocked]
-https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us" group-title="🇺🇸 United States",Willow Sports (1080p)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us" group-title="🇺🇸 United States",Willow Sports (1080p) [Geo-blocked]
@@ -7763,6 +7763,28 @@ http://45.5.59.237:8000/play/a0a9/index.m3u8
 http://190.60.48.151:8010/play/a079/index.m3u8
 #EXTINF:-1 tvg-id="HBO.us" group-title="🇺🇸 United States",HBO (720p)
 http://tvsen7.aynascope.net/hbo/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.us" group-title="🇺🇸 United States",Disney Channel (720p)
+https://sxcce.dpdns.org/live/31962.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us" group-title="🇺🇸 United States",Disney Junior
+https://sxcce.dpdns.org/live/31956.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.us" group-title="🇺🇸 United States",Disney XD
+https://sxcce.dpdns.org/live/31957.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="🇺🇸 United States",Cartoon Network
+http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8
+#EXTINF:-1 tvg-id="Inspiranime.us" group-title="🇺🇸 United States",Inspiranime (720p)
+https://stream.inspiranime.com/anime/sakura.m3u8
+#EXTINF:-1 tvg-id="MTVClassic.us" group-title="🇺🇸 United States",MTV Classic (480p)
+http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
+#EXTINF:-1 tvg-id="MTVLive.us" group-title="🇺🇸 United States",MTV Live HD (720p)
+http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
+#EXTINF:-1 tvg-id="VH1.us" group-title="🇺🇸 United States",VH1 (1080p)
+http://85.237.89.70:9590/uk-s/VH1/index.m3u8
+#EXTINF:-1 tvg-id="Pop.us" group-title="🇺🇸 United States",Pop
+http://85.237.89.70:9590/uk-s/POP/index.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" group-title="🇺🇸 United States",CNN International
+http://85.237.89.70:9590/uk-s/CNN/mono.m3u8
+#EXTINF:-1 tvg-id="ABC.us" group-title="🇺🇸 United States",ABC (720p) [Not 24/7]
+http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" group-title="🇺🇸 United States",30A Darcizzle Offshore (720p)
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="🇺🇸 United States",30A Georgia Hollywood Review TV (720p)
@@ -10809,7 +10831,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TNT.us" group-title="🇺🇸 United States",TNT East (480p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
-#EXTINF:-1 tvg-id="TNT.us" group-title="🇺🇸 United States",TNT East (360p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TNT.us" group-title="🇺🇸 United States",TNT (480i)
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 #EXTINF:-1 tvg-id="TNT.us" group-title="🇺🇸 United States",TNT East (360p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_4_1064000.m3u8
@@ -12281,6 +12303,8 @@ https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" group-title="📰 International News",BBC News UK HD (720p)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" group-title="📰 International News",BBC News (576p)
+http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" group-title="📰 International News",BBC News (720p)
 https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.mpd
 #EXTINF:-1 tvg-id="BBCNews.uk" group-title="📰 International News",BBC News (720p)
@@ -12313,6 +12337,8 @@ http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
 http://168.228.44.241:9997/play/a073/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" group-title="📰 International News",CNN International North America (1080p)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" group-title="📰 International News",CNN International
+http://85.237.89.70:9590/uk-s/CNN/mono.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr" group-title="📰 International News",Euronews English (720p)
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="📰 International News",France 24 (720p)
